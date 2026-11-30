@@ -20,6 +20,7 @@ export default async function RecherchePage({
   const t = await getTranslations("Search");
   const tNav = await getTranslations("Nav");
   const tAutour = await getTranslations("Autour");
+  const tDepart = await getTranslations("Depart");
   const base = `/${logement.id}`;
 
   const items: SearchItem[] = [];
@@ -45,6 +46,17 @@ export default async function RecherchePage({
       subtitle: tNav("sections.pratique"),
       href: `${base}/pratique#sec-${i}`,
       haystack: `${titre} ${pick(sec.contenu, locale)}`.toLowerCase(),
+    });
+  }
+
+  // Consigne poubelles.
+  if (logement.pratique.poubelles) {
+    const titre = tDepart("poubelles");
+    items.push({
+      title: titre,
+      subtitle: tNav("sections.pratique"),
+      href: `${base}/pratique#poubelles`,
+      haystack: `${titre} ${pick(logement.pratique.poubelles, locale)}`.toLowerCase(),
     });
   }
 

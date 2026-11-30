@@ -72,6 +72,7 @@ import VideoEmbed from "@/components/VideoEmbed";
 import Accordion from "@/components/Accordion";
 import JacuzziBouton from "@/components/JacuzziBouton";
 import SectionHeader from "@/components/SectionHeader";
+import PoubellesCarte from "@/components/PoubellesCarte";
 
 export default async function PratiquePage({
   params,
@@ -85,6 +86,7 @@ export default async function PratiquePage({
   if (!logement) notFound();
 
   const t = await getTranslations("Pratique");
+  const tDepart = await getTranslations("Depart");
   const { pratique } = logement;
   const r = pratique.reglementInterieur;
   const base = `/${logement.id}`;
@@ -190,6 +192,9 @@ export default async function PratiquePage({
             <Bullets items={pickList(pratique.aSavoir, locale)} />
           </InfoCard>
         )}
+
+        {/* Poubelles (la même consigne que sur la page Départ) */}
+        <PoubellesCarte pratique={pratique} locale={locale} titre={tDepart("poubelles")} />
 
         {/* Électroménager */}
         <InfoCard icon={CookingPot} title={t("electromenager")}>

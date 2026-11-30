@@ -1,12 +1,12 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Clock, ClipboardList, Trash2, Sparkles, Hourglass, ExternalLink } from "lucide-react";
+import { Clock, ClipboardList, Sparkles, Hourglass, ExternalLink } from "lucide-react";
 import { getLogement } from "@/data/logements";
 import { pick } from "@/lib/content";
 import Header from "@/components/Header";
 import HighlightCard from "@/components/HighlightCard";
 import InfoCard from "@/components/InfoCard";
-import VideoEmbed from "@/components/VideoEmbed";
+import PoubellesCarte from "@/components/PoubellesCarte";
 
 export default async function DepartPage({
   params,
@@ -88,30 +88,7 @@ export default async function DepartPage({
         )}
 
         {/* Poubelles (masqué si non renseigné, ex. détaillé dans un accordéon) */}
-        {pratique.poubelles && (
-        <InfoCard icon={Trash2} title={t("poubelles")}>
-          <p className="whitespace-pre-line">{pick(pratique.poubelles, locale)}</p>
-          {pratique.poubellesPhoto && (
-            <div className="mt-3">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={pratique.poubellesPhoto}
-                alt=""
-                className="w-full rounded-tile object-cover shadow-[0_2px_12px_rgba(58,46,41,0.08)]"
-              />
-            </div>
-          )}
-          {pratique.poubellesVideo && (
-            <div className="mt-3">
-              <VideoEmbed
-                url={pratique.poubellesVideo}
-                title={t("poubelles")}
-                portrait={pratique.poubellesVideoPortrait}
-              />
-            </div>
-          )}
-        </InfoCard>
-        )}
+        <PoubellesCarte pratique={pratique} locale={locale} titre={t("poubelles")} />
 
         {/* Ménage pendant le séjour (service en cours de séjour, ≠ ménage de départ) */}
         <InfoCard icon={Sparkles} title={t("menage")}>
