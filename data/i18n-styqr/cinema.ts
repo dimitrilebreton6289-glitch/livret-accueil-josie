@@ -2,11 +2,11 @@ import type { Tr } from "../i18n-content";
 
 /** Traductions propres au livret « Cinéma Room ». */
 export const cinemaTr: Record<string, Tr> = {
-  "🌡️ Le logement est chauffé par une pompe à chaleur, réglée à distance : merci de ne pas modifier ses réglages.\n\n🛏️ Le radiateur de la chambre peut être réglé, avec le boîtier situé sur le dessus. Pensez à l'éteindre à la fin de votre séjour.\n\nMerci de fermer les fenêtres quand le chauffage ou la clim fonctionne.": {
-    en: "🌡️ The home is heated by a heat pump, controlled remotely: please don't change its settings.\n\n🛏️ The bedroom radiator can be adjusted using the control unit on top. Please switch it off at the end of your stay.\n\nPlease keep the windows closed while the heating or air conditioning is on.",
-    de: "🌡️ Die Unterkunft wird von einer Wärmepumpe beheizt, die aus der Ferne gesteuert wird: Bitte ändern Sie ihre Einstellungen nicht.\n\n🛏️ Der Heizkörper im Schlafzimmer kann über das Bedienfeld oben eingestellt werden. Bitte schalten Sie ihn am Ende Ihres Aufenthalts aus.\n\nBitte halten Sie die Fenster geschlossen, solange Heizung oder Klimaanlage läuft.",
-    es: "🌡️ El alojamiento se calienta con una bomba de calor, regulada a distancia: no modifique sus ajustes, por favor.\n\n🛏️ El radiador del dormitorio se puede regular con el mando situado en la parte superior. Apáguelo al final de su estancia.\n\nCierre las ventanas mientras funcione la calefacción o el aire acondicionado.",
-    it: "🌡️ L'alloggio è riscaldato da una pompa di calore, regolata a distanza: vi preghiamo di non modificarne le impostazioni.\n\n🛏️ Il termosifone della camera si regola con il comando sulla parte superiore. Spegnetelo alla fine del soggiorno.\n\nChiudete le finestre quando il riscaldamento o la climatizzazione sono in funzione.",
+  "🌡️ Le logement est chauffé par une pompe à chaleur, réglée à distance : merci de ne pas modifier ses réglages.\n\n🛏️ Le radiateur de la chambre est lui aussi géré à distance par le propriétaire : merci de ne pas le régler.\n\nMerci de fermer les fenêtres quand le chauffage ou la clim fonctionne.": {
+    en: "🌡️ The home is heated by a heat pump, controlled remotely: please don't change its settings.\n\n🛏️ The bedroom radiator is also managed remotely by the owner: please don't adjust it.\n\nPlease keep the windows closed while the heating or air conditioning is on.",
+    de: "🌡️ Die Unterkunft wird von einer Wärmepumpe beheizt, die aus der Ferne gesteuert wird: Bitte ändern Sie ihre Einstellungen nicht.\n\n🛏️ Auch der Heizkörper im Schlafzimmer wird vom Eigentümer aus der Ferne gesteuert: Bitte verstellen Sie ihn nicht.\n\nBitte halten Sie die Fenster geschlossen, solange Heizung oder Klimaanlage läuft.",
+    es: "🌡️ El alojamiento se calienta con una bomba de calor, regulada a distancia: no modifique sus ajustes, por favor.\n\n🛏️ El propietario también controla a distancia el radiador del dormitorio: no lo regule, por favor.\n\nCierre las ventanas mientras funcione la calefacción o el aire acondicionado.",
+    it: "🌡️ L'alloggio è riscaldato da una pompa di calore, regolata a distanza: vi preghiamo di non modificarne le impostazioni.\n\n🛏️ Anche il termosifone della camera è gestito a distanza dal proprietario: vi preghiamo di non regolarlo.\n\nChiudete le finestre quando il riscaldamento o la climatizzazione sono in funzione.",
   },
   "Rendez-vous au 27 rue Éole, à Moult-Chicheboville. Ouvrez le portail de la cour avec le code 1437# et garez-vous à l'intérieur. ⚠️ Il n'y a de la place que pour une seule voiture : si vous venez à deux véhicules, un parking est disponible au niveau de la mairie, un peu plus loin.": {
     en: "Head to 27 rue Éole in Moult-Chicheboville. Open the courtyard gate with the code 1437# and park inside. ⚠️ There is room for only one car: if you come with two vehicles, there is a car park by the town hall, a little further on.",
@@ -98,11 +98,11 @@ export const cinemaTr: Record<string, Tr> = {
     es: "Netflix, Disney+, Canal+",
     it: "Netflix, Disney+, Canal+",
   },
-  "Fermer les fenêtres, éteindre les lumières, le vidéoprojecteur, la borne d'arcade et le radiateur de la chambre": {
-    en: "Close the windows, switch off the lights, the projector, the arcade machine and the bedroom radiator",
-    de: "Fenster schließen, Lichter, Beamer, Spielautomat und Heizkörper im Schlafzimmer ausschalten",
-    es: "Cierre las ventanas y apague las luces, el videoproyector, la máquina recreativa y el radiador del dormitorio",
-    it: "Chiudere le finestre, spegnere le luci, il videoproiettore, la macchina arcade e il termosifone della camera",
+  "Fermer les fenêtres, éteindre les lumières, le vidéoprojecteur et la borne d'arcade": {
+    en: "Close the windows and switch off the lights, the projector and the arcade machine",
+    de: "Fenster schließen, Lichter, Beamer und Spielautomat ausschalten",
+    es: "Cierre las ventanas y apague las luces, el videoproyector y la máquina recreativa",
+    it: "Chiudere le finestre, spegnere le luci, il videoproiettore e la macchina arcade",
   },
   "Le départ est prévu au plus tard à 10h. Un départ tardif (12h, 13h ou 14h) est possible sur demande, selon disponibilité, moyennant un supplément. Réglez-le via le lien ci-dessous, puis indiquez-nous votre heure de départ une fois le paiement effectué.": {
     en: "Check-out is by 10 am at the latest. A late check-out (12 pm, 1 pm or 2 pm) is possible on request, subject to availability, for an extra fee. Pay for it via the link below, then tell us your departure time once payment is made.",

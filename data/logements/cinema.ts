@@ -176,8 +176,7 @@ export const cinema: Logement = {
       {
         titre: "🌡️ Chauffage & climatisation",
         contenu:
-          "🌡️ Le logement est chauffé par une pompe à chaleur, réglée à distance : merci de ne pas modifier ses réglages.\n\n🛏️ Le radiateur de la chambre peut être réglé, avec le boîtier situé sur le dessus. Pensez à l'éteindre à la fin de votre séjour.\n\nMerci de fermer les fenêtres quand le chauffage ou la clim fonctionne.",
-        photos: ["/logements/cinema/radiateur-chambre.jpg"],
+          "🌡️ Le logement est chauffé par une pompe à chaleur, réglée à distance : merci de ne pas modifier ses réglages.\n\n🛏️ Le radiateur de la chambre est lui aussi géré à distance par le propriétaire : merci de ne pas le régler.\n\nMerci de fermer les fenêtres quand le chauffage ou la clim fonctionne.",
       },
       {
         titre: "👥 Visiteurs",
@@ -266,7 +265,7 @@ export const cinema: Logement = {
     horaire: "Jusqu'à 10h",
     instructions: [
       "Faire la vaisselle, la ranger et vider les poubelles",
-      "Fermer les fenêtres, éteindre les lumières, le vidéoprojecteur, la borne d'arcade et le radiateur de la chambre",
+      "Fermer les fenêtres, éteindre les lumières, le vidéoprojecteur et la borne d'arcade",
       "Penser à vous déconnecter des plateformes utilisées avec vos identifiants (Netflix, Disney+, etc.)",
       "Fermer le logement à clé et remettre les clés dans la boîte à clés",
     ],
