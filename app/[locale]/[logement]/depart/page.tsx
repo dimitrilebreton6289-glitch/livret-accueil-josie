@@ -43,7 +43,7 @@ export default async function DepartPage({
                 <span className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white">
                   {i + 1}
                 </span>
-                <span className="pt-0.5">{pick(step, locale)}</span>
+                <span className="whitespace-pre-line pt-0.5">{pick(step, locale)}</span>
               </li>
             ))}
           </ol>

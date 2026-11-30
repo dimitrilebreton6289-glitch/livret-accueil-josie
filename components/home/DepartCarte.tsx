@@ -98,7 +98,7 @@ export default function DepartCarte({
                         >
                           {coches[i] && <Check size={14} strokeWidth={3} />}
                         </span>
-                        {ins}
+                        <span className="whitespace-pre-line">{ins}</span>
                       </button>
                     </li>
                   ))}

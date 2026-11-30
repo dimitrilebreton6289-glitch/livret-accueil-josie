@@ -227,7 +227,7 @@ export const chateau: Logement = {
       {
         titre: "🔑 Départ : rendre les clés",
         contenu:
-          "Le jour du départ, suivez cette vidéo pour sortir de la résidence et remettre les clés dans la boîte à clés de la place n° 24.",
+          "Le jour du départ, suivez cette vidéo pour sortir de la résidence et remettre les clés dans la boîte à clés de la place n° 24.\n\n⚠️ La porte côté parking se referme derrière vous. Une fois les clés déposées, vous ne pourrez plus les utiliser : choisissez votre sortie avant.\n1️⃣ Laissez la porte côté parking ouverte pendant que vous déposez les clés dans la boîte (place n° 24), puis ressortez par l'immeuble.\n2️⃣ Ou ouvrez la porte du garage avec le badge, remettez-le avec les clés dans la boîte, brouillez le code, puis sortez par le garage avant qu'il se referme.",
         video: "/logements/chateau/videos/depart-cles.mp4",
         videoPortrait: true,
       },
@@ -294,6 +294,7 @@ export const chateau: Logement = {
       "Laisser les draps sur les lits (l'équipe de ménage s'en charge) et les serviettes utilisées dans la salle de bain",
       "Fermer les fenêtres, éteindre les lumières et baisser les radiateurs depuis l'écran de commande de l'entrée",
       "Penser à vous déconnecter des plateformes utilisées avec vos identifiants (Netflix, Amazon Prime, etc.)",
+      "⚠️ La porte côté parking se referme derrière vous. Une fois les clés déposées, vous ne pourrez plus les utiliser : choisissez votre sortie avant.\n1️⃣ Laissez la porte côté parking ouverte pendant que vous déposez les clés dans la boîte (place n° 24), puis ressortez par l'immeuble.\n2️⃣ Ou ouvrez la porte du garage avec le badge, remettez-le avec les clés dans la boîte, brouillez le code, puis sortez par le garage avant qu'il se referme.",
       "Fermer l'appartement à clé, puis remettre les clés dans la boîte à clés de la place n° 24 (voir la vidéo dans les infos pratiques)",
     ],
     departTardif: caen.depart.departTardif,
