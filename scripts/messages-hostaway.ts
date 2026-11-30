@@ -27,10 +27,7 @@ function phraseEntree(h: Horaire, id: string): string {
     : `L’entrée dans les lieux est possible à partir de ${heure(h)}.`;
 }
 
-/** Ligne supplémentaire propre à un logement (jacuzzi). */
-const LIGNE_JACUZZI =
-  "➡️ Votre logement donne accès à un jacuzzi privatif, partagé avec le logement voisin. Réservez votre créneau (matin, après-midi ou soir) au moins 24 h à l'avance ici :\nhttps://equipe.josie-conciergerie.fr/jacuzzi/{{hostaway_reservation_id}}?c={{channel_reservation_id}}";
-const JACUZZI: Record<string, string> = { cinema: LIGNE_JACUZZI, apto: LIGNE_JACUZZI };
+/* Le lien du jacuzzi (Cinéma Room, L'Apto) part désormais à la réservation, pas dans ce message. */
 
 /** Logements dont la vidéo d'arrivée du livret ne doit pas être annoncée dans le message. */
 const SANS_VIDEO = new Set(["lappart"]);
@@ -64,7 +61,6 @@ function message(l: (typeof logements)[number]): string {
     "",
     "➡️ Si vous souhaitez arriver plus tôt ou partir plus tard que l'horaire habituel, n'hésitez pas à nous le demander à l'avance, cela peut être possible selon les disponibilités.",
     "",
-    ...(JACUZZI[l.id] ? [JACUZZI[l.id], ""] : []),
     "➡️ Le jour de votre départ, une petite check-list est proposée dans le livret : appuyez sur « Je pars » pour prévenir directement notre équipe ménage.",
     "",
     "Bien à vous,",
