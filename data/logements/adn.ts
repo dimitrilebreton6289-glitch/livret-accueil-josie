@@ -101,7 +101,6 @@ const LAVERIES: Lieu[] = [
  * Au départ, la clé ET le badge sont remis dans cette même boîte (confirmé).
  *
  * ⚠️ À COMPLÉTER PAR AGATHE :
- *   - WiFi : nom du réseau + mot de passe
  *   - Chauffage, TV : modes d'emploi
  *
  * Pour traduire un texte, voir data/i18n-content.ts (clé = texte FR exact).
@@ -178,8 +177,8 @@ export const adn: Logement = {
   },
 
   wifi: {
-    reseau: "À compléter", // TODO: nom du réseau WiFi
-    motDePasse: "À compléter", // TODO: mot de passe WiFi
+    reseau: "Livebox-B6A0",
+    motDePasse: "3N2s5TFafNSSV9kWo4",
   },
 
   pratique: {
