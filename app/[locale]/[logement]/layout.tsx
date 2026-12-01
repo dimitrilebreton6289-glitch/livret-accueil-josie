@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getLogement, getLogementIds } from "@/data/logements";
 import BottomNav from "@/components/BottomNav";
 import WifiSheet from "@/components/WifiSheet";
+import MemoSejour from "@/components/MemoSejour";
 import { titreCourt, titreLogement } from "@/lib/titre-logement";
 
 /** Pré-génère les pages de chaque logement. */
@@ -68,6 +69,7 @@ export default async function LogementLayout({
 
   return (
     <div className="mx-auto min-h-dvh max-w-[430px] bg-cream">
+      <MemoSejour livret={logement.id} />
       <div className="pb-28">{children}</div>
       <BottomNav base={base} />
       <WifiSheet

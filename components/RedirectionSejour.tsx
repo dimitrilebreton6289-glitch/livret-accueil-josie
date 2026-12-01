@@ -5,6 +5,9 @@ import { useLocale, useTranslations } from "next-intl";
 import { chargerInfo } from "@/lib/sejour";
 import { livretDeListing } from "@/data/hostaway";
 
+/** Pages du livret qu'un lien de séjour peut ouvrir directement (…&page=depart). */
+const PAGES = ["arrivee", "depart", "pratique", "autour", "numeros", "services"];
+
 /** Retrouve le livret de la réservation (lien universel Hostaway) et l'ouvre. */
 export default function RedirectionSejour() {
   const t = useTranslations("Sejour");
@@ -15,6 +18,8 @@ export default function RedirectionSejour() {
     const p = new URLSearchParams(window.location.search);
     const r = p.get("r") ?? "";
     const c = p.get("c") ?? "";
+    const demande = p.get("page") ?? "";
+    const page = PAGES.includes(demande) ? `/${demande}` : "";
     if (!r || !c) {
       setErreur(true);
       return;
@@ -26,7 +31,7 @@ export default function RedirectionSejour() {
         return;
       }
       window.location.replace(
-        `/${locale}/${livret}?r=${encodeURIComponent(r)}&c=${encodeURIComponent(c)}`,
+        `/${locale}/${livret}${page}?r=${encodeURIComponent(r)}&c=${encodeURIComponent(c)}`,
       );
     });
   }, [locale]);
