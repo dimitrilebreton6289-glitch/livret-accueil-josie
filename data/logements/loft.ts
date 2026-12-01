@@ -145,7 +145,8 @@ export const loft: Logement = {
       {
         titre: "🌡️ Chauffage",
         contenu:
-          "Radiateur vertical : appuyez sur le côté de l'appareil pour faire apparaître l'écran. Radiateurs horizontaux : l'écran se trouve sous le clapet blanc. Appuyez ensuite sur On/Off pour allumer, puis réglez la température avec les flèches. Merci de veiller à limiter votre consommation.",
+          "Radiateur vertical : appuyez sur le côté de l'appareil pour faire apparaître l'écran. Radiateurs horizontaux : l'écran se trouve sous le clapet blanc. Appuyez ensuite sur On/Off pour allumer, puis réglez la température avec les flèches.\n\n🔌 Un interrupteur se trouve aussi derrière les radiateurs : en bas à droite pour les radiateurs horizontaux, en bas à gauche pour les verticaux.\n\nMerci de veiller à limiter votre consommation.",
+        photos: ["/logements/loft/radiateur.jpg"],
       },
       {
         titre: "🧹 Ménage",
