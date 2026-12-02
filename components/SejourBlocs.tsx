@@ -176,7 +176,7 @@ function Avis({ sejour }: { sejour: Sejour }) {
   async function choisir(n: number) {
     setNote(n);
     const ok = await envoyerRetour(sejour, { type: "avis", note: n });
-    setEtape(ok ? (n >= 4 ? "merci" : "detail") : "erreur");
+    setEtape(ok ? (n >= 5 ? "merci" : "detail") : "erreur");
   }
 
   async function envoyerDetail() {
@@ -234,13 +234,13 @@ function Avis({ sejour }: { sejour: Sejour }) {
           >
             {t("envoyer")}
           </button>
-          {lienPublic}
         </div>
       )}
       {etape === "merci" && (
         <div>
-          <p className="text-sm text-ink/85">{note >= 4 ? t("avisMerciBon") : t("avisMerci")}</p>
-          {lienPublic}
+          <p className="text-sm text-ink/85">{note >= 5 ? t("avisMerciBon") : t("avisMerci")}</p>
+          {/* L'avis public n'est proposé qu'avec 5 étoiles ; en dessous, le message reste privé. */}
+          {note >= 5 && lienPublic}
         </div>
       )}
       {etape === "erreur" && <p className="text-sm text-terracotta-dark">{t("erreur")}</p>}
