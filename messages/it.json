@@ -238,5 +238,30 @@
     "arriveeAnticipee": "Arrivo anticipato",
     "reserver": "Prenota",
     "demande": "Un'altra richiesta? Scriveteci tramite la prenotazione."
+  },
+  "Options": {
+    "titre": "Arrivo anticipato / partenza posticipata",
+    "arriveeTexte": "Arrivare prima dell'orario abituale è possibile su richiesta, secondo disponibilità e con un supplemento.",
+    "departTexte": "Partire più tardi dell'orario abituale è possibile su richiesta, secondo disponibilità e con un supplemento. Scegliete l'orario di partenza.",
+    "apresTitre": "Dopo il pagamento",
+    "apresTexte": "Scriveteci su WhatsApp con il vostro alloggio e l'orario desiderato: confermiamo rapidamente.",
+    "whatsappBouton": "Scrivere su WhatsApp",
+    "whatsappMessage": "Buongiorno, ho appena pagato un'opzione (arrivo anticipato o partenza posticipata). Il mio alloggio: … Orario desiderato: …",
+    "vacherie": "Queste opzioni non sono previste per La Vacherie (Moisson).",
+    "retrouver": "Trovare la mia guida di benvenuto"
+  },
+  "Retrouver": {
+    "titre": "Trovare la mia guida di benvenuto",
+    "intro": "Inserite il numero della prenotazione per aprire la guida personalizzata: codici di accesso, calendario della jacuzzi, partenza…",
+    "label": "Numero di prenotazione",
+    "placeholder": "Codice Airbnb (HM…) o n. Booking",
+    "aide": "Lo trovate nel messaggio di conferma della piattaforma. Funziona durante il soggiorno, dal giorno di arrivo fino al giorno dopo la partenza.",
+    "bouton": "Apri la mia guida",
+    "recherche": "Ricerca…",
+    "introuvable": "Prenotazione non trovata. Controllate il numero: deve corrispondere a un soggiorno in corso. Potete anche scriverci.",
+    "trop": "Troppi tentativi. Riprovate tra qualche minuto.",
+    "reseau": "Impossibile verificare al momento. Riprovate tra un istante.",
+    "options": "Arrivo anticipato o partenza posticipata?",
+    "whatsapp": "Una domanda? Scriveteci su WhatsApp"
   }
 }

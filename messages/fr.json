@@ -238,5 +238,30 @@
     "arriveeAnticipee": "Arrivée anticipée",
     "reserver": "Réserver",
     "demande": "Une autre demande ? Écrivez-nous par la messagerie de votre réservation."
+  },
+  "Options": {
+    "titre": "Arrivée anticipée / départ tardif",
+    "arriveeTexte": "Arriver plus tôt que l'horaire habituel est possible sur demande, selon disponibilité, moyennant un supplément.",
+    "departTexte": "Partir plus tard que l'horaire habituel est possible sur demande, selon disponibilité, moyennant un supplément. Choisissez l'heure de votre départ.",
+    "apresTitre": "Après le paiement",
+    "apresTexte": "Écrivez-nous sur WhatsApp avec votre logement et l'heure souhaitée : nous vous confirmons rapidement.",
+    "whatsappBouton": "Écrire sur WhatsApp",
+    "whatsappMessage": "Bonjour, je viens de régler une option (arrivée anticipée ou départ tardif). Mon logement : … Heure souhaitée : …",
+    "vacherie": "Ces options ne sont pas proposées pour La Vacherie (Moisson).",
+    "retrouver": "Retrouver mon livret d'accueil"
+  },
+  "Retrouver": {
+    "titre": "Retrouver mon livret",
+    "intro": "Saisissez le numéro de votre réservation pour ouvrir votre livret personnalisé : codes d'accès, calendrier du jacuzzi, départ…",
+    "label": "Numéro de réservation",
+    "placeholder": "Code Airbnb (HM…) ou n° Booking",
+    "aide": "Vous le trouvez dans le message de confirmation de votre plateforme. Il fonctionne pendant votre séjour, du jour d'arrivée jusqu'au lendemain du départ.",
+    "bouton": "Ouvrir mon livret",
+    "recherche": "Recherche…",
+    "introuvable": "Réservation introuvable. Vérifiez le numéro : il doit correspondre à un séjour en cours. Vous pouvez aussi nous écrire.",
+    "trop": "Trop d'essais. Réessayez dans quelques minutes.",
+    "reseau": "Impossible de vérifier pour le moment. Réessayez dans un instant.",
+    "options": "Arrivée anticipée ou départ tardif ?",
+    "whatsapp": "Une question ? Écrivez-nous sur WhatsApp"
   }
 }

@@ -238,5 +238,30 @@
     "arriveeAnticipee": "Early arrival",
     "reserver": "Book",
     "demande": "Another request? Message us through your booking."
+  },
+  "Options": {
+    "titre": "Early arrival / late check-out",
+    "arriveeTexte": "Arriving earlier than the usual time is possible on request, subject to availability, for an extra charge.",
+    "departTexte": "Leaving later than the usual time is possible on request, subject to availability, for an extra charge. Choose your departure time.",
+    "apresTitre": "After payment",
+    "apresTexte": "Message us on WhatsApp with your accommodation and the time you'd like: we'll confirm quickly.",
+    "whatsappBouton": "Message us on WhatsApp",
+    "whatsappMessage": "Hello, I have just paid for an option (early arrival or late check-out). My accommodation: … Requested time: …",
+    "vacherie": "These options are not offered for La Vacherie (Moisson).",
+    "retrouver": "Find my welcome guide"
+  },
+  "Retrouver": {
+    "titre": "Find my welcome guide",
+    "intro": "Enter your booking number to open your personalised guide: access codes, hot tub calendar, check-out…",
+    "label": "Booking number",
+    "placeholder": "Airbnb code (HM…) or Booking no.",
+    "aide": "You'll find it in your platform's confirmation message. It works during your stay, from the arrival day until the day after departure.",
+    "bouton": "Open my guide",
+    "recherche": "Searching…",
+    "introuvable": "Booking not found. Please check the number: it must match a stay in progress. You can also message us.",
+    "trop": "Too many attempts. Please try again in a few minutes.",
+    "reseau": "Unable to check right now. Please try again in a moment.",
+    "options": "Early arrival or late check-out?",
+    "whatsapp": "Any question? Message us on WhatsApp"
   }
 }

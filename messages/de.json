@@ -238,5 +238,30 @@
     "arriveeAnticipee": "Frühe Anreise",
     "reserver": "Buchen",
     "demande": "Ein anderer Wunsch? Schreiben Sie uns über die Nachrichten Ihrer Buchung."
+  },
+  "Options": {
+    "titre": "Frühe Anreise / später Check-out",
+    "arriveeTexte": "Eine frühere Anreise als zur üblichen Zeit ist auf Anfrage möglich, je nach Verfügbarkeit und gegen Aufpreis.",
+    "departTexte": "Eine spätere Abreise als zur üblichen Zeit ist auf Anfrage möglich, je nach Verfügbarkeit und gegen Aufpreis. Wählen Sie Ihre Abreisezeit.",
+    "apresTitre": "Nach der Zahlung",
+    "apresTexte": "Schreiben Sie uns per WhatsApp mit Ihrer Unterkunft und der gewünschten Uhrzeit: Wir bestätigen schnell.",
+    "whatsappBouton": "Per WhatsApp schreiben",
+    "whatsappMessage": "Guten Tag, ich habe soeben eine Option bezahlt (frühe Anreise oder später Check-out). Meine Unterkunft: … Gewünschte Uhrzeit: …",
+    "vacherie": "Diese Optionen werden für La Vacherie (Moisson) nicht angeboten.",
+    "retrouver": "Meine Willkommensmappe finden"
+  },
+  "Retrouver": {
+    "titre": "Meine Willkommensmappe finden",
+    "intro": "Geben Sie Ihre Buchungsnummer ein, um Ihre persönliche Mappe zu öffnen: Zugangscodes, Whirlpool-Kalender, Abreise…",
+    "label": "Buchungsnummer",
+    "placeholder": "Airbnb-Code (HM…) oder Booking-Nr.",
+    "aide": "Sie finden sie in der Bestätigungsnachricht Ihrer Plattform. Sie funktioniert während Ihres Aufenthalts, vom Anreisetag bis zum Tag nach der Abreise.",
+    "bouton": "Meine Mappe öffnen",
+    "recherche": "Suche läuft…",
+    "introuvable": "Buchung nicht gefunden. Bitte prüfen Sie die Nummer: Sie muss zu einem laufenden Aufenthalt gehören. Sie können uns auch schreiben.",
+    "trop": "Zu viele Versuche. Bitte versuchen Sie es in einigen Minuten erneut.",
+    "reseau": "Überprüfung derzeit nicht möglich. Bitte versuchen Sie es gleich noch einmal.",
+    "options": "Frühe Anreise oder später Check-out?",
+    "whatsapp": "Eine Frage? Schreiben Sie uns per WhatsApp"
   }
 }

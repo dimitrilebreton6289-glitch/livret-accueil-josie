@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { chargerInfo } from "@/lib/sejour";
+import FormulaireSejour from "@/components/FormulaireSejour";
 import { livretDeListing } from "@/data/hostaway";
 
 /** Pages du livret qu'un lien de séjour peut ouvrir directement (…&page=depart). */
@@ -13,6 +14,8 @@ export default function RedirectionSejour() {
   const t = useTranslations("Sejour");
   const locale = useLocale();
   const [erreur, setErreur] = useState(false);
+  // Sans numéros dans l'adresse (ex. porte-clés NFC) : on propose de saisir son numéro de réservation.
+  const [formulaire, setFormulaire] = useState(false);
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
@@ -21,7 +24,7 @@ export default function RedirectionSejour() {
     const demande = p.get("page") ?? "";
     const page = PAGES.includes(demande) ? `/${demande}` : "";
     if (!r || !c) {
-      setErreur(true);
+      setFormulaire(true);
       return;
     }
     chargerInfo(r, c).then((info) => {
@@ -35,6 +38,8 @@ export default function RedirectionSejour() {
       );
     });
   }, [locale]);
+
+  if (formulaire) return <FormulaireSejour />;
 
   return (
     <main className="mx-auto max-w-[430px] px-6 py-24 text-center">
