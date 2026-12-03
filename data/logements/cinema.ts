@@ -210,7 +210,7 @@ export const cinema: Logement = {
       "Sèche-cheveux",
     ],
     reglementInterieur: {
-      capaciteMax: 4,
+      capaciteMax: 2,
       nonFumeur: true,
       animauxAcceptes: false,
       evenementsAutorises: false,

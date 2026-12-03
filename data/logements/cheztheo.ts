@@ -100,7 +100,7 @@ const prochesDuVaugueux = (l: Lieu) =>
  *     dosettes ».
  *   - StyQR parle d'un « code de boîte à clés » alors que l'accès se fait par
  *     la serrure connectée Nuki : la boîte à clés n'est pas mentionnée ici.
- *   - Capacité : 4 personnes retenues (lit double + canapé-lit d'appoint).
+ *   - Capacité : 2 personnes (confirmé le 2026-12-03).
  *   - Nom exact de l'arrêt de tram le plus proche (« Lux - Victor Lépine »).
  *
  * Pour traduire un texte, voir data/i18n-styqr/cheztheo.ts (clé = texte FR exact).
@@ -225,7 +225,7 @@ export const cheztheo: Logement = {
     ],
     electromenager: ["Plaque de cuisson", "Four", "Micro-ondes", "Hotte", "Réfrigérateur", "Machine à café", "Bouilloire", "Grille-pain", "TV"],
     reglementInterieur: {
-      capaciteMax: 4,
+      capaciteMax: 2,
       nonFumeur: true,
       animauxAcceptes: false,
       evenementsAutorises: false,

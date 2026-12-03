@@ -141,7 +141,7 @@ export const boucherie2: Logement = {
           "En cas de casse de vaisselle durant votre séjour, merci de nous en informer afin que nous puissions remplacer les éléments manquants. Selon la nature des articles endommagés, un remboursement pourra être demandé.",
       },
     ],
-    electromenager: ["Plaque de cuisson", "Réfrigérateur", "Machine Nespresso", "TV"],
+    electromenager: ["Plaque de cuisson", "Four", "Réfrigérateur", "Machine Nespresso", "TV"],
     reglementInterieur: boucherie1.pratique.reglementInterieur,
     poubelles: boucherie1.pratique.poubelles,
     animaux: boucherie1.pratique.animaux,

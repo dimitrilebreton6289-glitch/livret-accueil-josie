@@ -212,6 +212,7 @@ export const boucherie1: Logement = {
     ],
     electromenager: [
       "Plaque de cuisson",
+      "Four",
       "Réfrigérateur",
       "Machine Nespresso",
       "TV",
@@ -239,6 +240,7 @@ export const boucherie1: Logement = {
     "Canapé-lit",
     "Cuisine équipée",
     "Plaque de cuisson",
+    "Four",
     "Réfrigérateur",
     "Machine Nespresso",
     "Salle de bain",

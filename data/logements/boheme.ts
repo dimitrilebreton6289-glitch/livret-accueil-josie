@@ -117,6 +117,7 @@ export const boheme: Logement = {
     electromenager: [
       "Machine à café Nespresso",
       "Plaques de cuisson tactiles",
+      "Four",
       "Réfrigérateur",
       "Micro-ondes",
       "Grille-pain",
@@ -146,6 +147,7 @@ export const boheme: Logement = {
     "TV (Orange)",
     "Machine Nespresso",
     "Plaques de cuisson tactiles",
+    "Four",
     "Réfrigérateur",
     "Micro-ondes",
     "Grille-pain",
