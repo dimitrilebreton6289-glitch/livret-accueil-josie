@@ -6020,11 +6020,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     },
 
   // ------------------------------------------ Tilleul 3 (Caen, 38 rue des Tilleuls)
-  "Bienvenue au Tilleul 3 ! Votre studio, pensé pour une personne, est niché dans une rue calme, à deux pas de l'université, du Jardin des Plantes et de la Vallée des Jardins. Le château et le centre historique sont à une dizaine de minutes à pied. Très bon séjour à Caen ! 🌳": {
-    en: "Welcome to Tilleul 3! Your studio, designed for one person, is tucked away on a quiet street, a stone's throw from the university, the Jardin des Plantes and the Vallée des Jardins. The castle and the historic centre are about ten minutes' walk away. Enjoy your stay in Caen! 🌳",
-    de: "Willkommen im Tilleul 3! Ihr Studio für eine Person liegt in einer ruhigen Straße, nur wenige Schritte von der Universität, dem Jardin des Plantes und der Vallée des Jardins entfernt. Schloss und Altstadt erreichen Sie in etwa zehn Gehminuten. Einen schönen Aufenthalt in Caen! 🌳",
-    es: "¡Bienvenido a Tilleul 3! Su estudio, pensado para una persona, se encuentra en una calle tranquila, a dos pasos de la universidad, del Jardin des Plantes y de la Vallée des Jardins. El castillo y el centro histórico están a unos diez minutos a pie. ¡Que disfrute de su estancia en Caen! 🌳",
-    it: "Benvenuti al Tilleul 3! Il vostro monolocale, pensato per una persona, si trova in una via tranquilla, a due passi dall'università, dal Jardin des Plantes e dalla Vallée des Jardins. Il castello e il centro storico sono a una decina di minuti a piedi. Buon soggiorno a Caen! 🌳",
+  "Bienvenue au Tilleul 3 ! Votre studio, pensé pour deux personnes maximum, est niché dans une rue calme, à deux pas de l'université, du Jardin des Plantes et de la Vallée des Jardins. Le château et le centre historique sont à une dizaine de minutes à pied. Très bon séjour à Caen ! 🌳": {
+    en: "Welcome to Tilleul 3! Your studio, designed for up to two people, is tucked away on a quiet street, a stone's throw from the university, the Jardin des Plantes and the Vallée des Jardins. The castle and the historic centre are about ten minutes' walk away. Enjoy your stay in Caen! 🌳",
+    de: "Willkommen im Tilleul 3! Ihr Studio für maximal zwei Personen liegt in einer ruhigen Straße, nur wenige Schritte von der Universität, dem Jardin des Plantes und der Vallée des Jardins entfernt. Schloss und Altstadt erreichen Sie in etwa zehn Gehminuten. Einen schönen Aufenthalt in Caen! 🌳",
+    es: "¡Bienvenido a Tilleul 3! Su estudio, pensado para dos personas como máximo, se encuentra en una calle tranquila, a dos pasos de la universidad, del Jardin des Plantes y de la Vallée des Jardins. El castillo y el centro histórico están a unos diez minutos a pie. ¡Que disfrute de su estancia en Caen! 🌳",
+    it: "Benvenuti al Tilleul 3! Il vostro monolocale, pensato per massimo due persone, si trova in una via tranquilla, a due passi dall'università, dal Jardin des Plantes e dalla Vallée des Jardins. Il castello e il centro storico sono a una decina di minuti a piedi. Buon soggiorno a Caen! 🌳",
   },
   "Pièce de vie avec lit et rangements": {
     en: "Living area with a bed and storage",

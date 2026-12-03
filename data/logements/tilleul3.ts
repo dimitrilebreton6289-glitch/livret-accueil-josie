@@ -34,7 +34,7 @@ export const tilleul3: Logement = {
   cover: "/logements/tilleul3/cover.jpg",
 
   motAccueil:
-    "Bienvenue au Tilleul 3 ! Votre studio, pensé pour une personne, est niché dans une rue calme, à deux pas de l'université, du Jardin des Plantes et de la Vallée des Jardins. Le château et le centre historique sont à une dizaine de minutes à pied. Très bon séjour à Caen ! 🌳",
+    "Bienvenue au Tilleul 3 ! Votre studio, pensé pour deux personnes maximum, est niché dans une rue calme, à deux pas de l'université, du Jardin des Plantes et de la Vallée des Jardins. Le château et le centre historique sont à une dizaine de minutes à pied. Très bon séjour à Caen ! 🌳",
 
   arrivee: {
     horaire: "Arrivée autonome à partir de 17h",
@@ -154,7 +154,7 @@ export const tilleul3: Logement = {
       "Sèche-cheveux",
     ],
     reglementInterieur: {
-      capaciteMax: 1,
+      capaciteMax: 2,
       nonFumeur: true,
       animauxAcceptes: true,
       evenementsAutorises: false,
