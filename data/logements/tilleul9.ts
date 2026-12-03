@@ -79,13 +79,14 @@ export const tilleul9: Logement = {
       "Le dépôt de bagages est possible, sous réserve de disponibilité du logement. Merci d'en faire la demande en amont afin que nous puissions vous confirmer la faisabilité.",
     decouverte: {
       rdc: [
+        "Entrée indépendante",
         "Pièce principale avec lit simple (1 personne)",
         "Coin cuisine équipé",
         "Coin repas",
         "Salle de bain avec WC",
       ],
       etage: [],
-      exterieur: [],
+      exterieur: ["Terrasse privée"],
     },
   },
 
@@ -136,7 +137,7 @@ export const tilleul9: Logement = {
           "Nous accueillons avec plaisir votre animal de compagnie (un seul animal par séjour). Un supplément tarifaire est appliqué pour son accueil.",
       },
     ],
-    electromenager: ["Plaques de cuisson", "Réfrigérateur", "Cafetière filtre", "Déshumidificateur"],
+    electromenager: ["Plaques de cuisson", "Four", "Micro-ondes", "Réfrigérateur", "Cafetière filtre", "Déshumidificateur"],
     reglementInterieur: {
       capaciteMax: 1,
       nonFumeur: true,
@@ -154,6 +155,10 @@ export const tilleul9: Logement = {
     "WiFi",
     "Lit simple",
     "Coin cuisine équipé",
+    "Four",
+    "Micro-ondes",
+    "Terrasse privée",
+    "Entrée indépendante",
     "Plaques de cuisson",
     "Réfrigérateur",
     "Cafetière filtre",

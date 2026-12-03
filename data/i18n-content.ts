@@ -324,6 +324,9 @@ export const BASE_CONTENT: Record<string, Tr> = {
     },
 
   // -------------------------------------------------- Électroménager / équipements
+  "Terrasse privée": { en: "Private terrace", de: "Private Terrasse", es: "Terraza privada", it: "Terrazza privata" },
+  "Chambre avec lit king size et lavabo": { en: "Bedroom with king-size bed and washbasin", de: "Schlafzimmer mit Kingsize-Bett und Waschbecken", es: "Dormitorio con cama king size y lavabo", it: "Camera con letto king size e lavabo" },
+  "Deux chambres avec un lit simple chacune": { en: "Two bedrooms with one single bed each", de: "Zwei Schlafzimmer mit je einem Einzelbett", es: "Dos dormitorios con una cama individual cada uno", it: "Due camere con un letto singolo ciascuna" },
   Four: { en: "Oven", de: "Backofen", es: "Horno", it: "Forno" },
   "Micro-ondes": {
     en: "Microwave",
@@ -6989,11 +6992,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "⚠️ El alojamiento no está adaptado a personas con movilidad reducida",
     it: "⚠️ L'alloggio non è adatto a persone con mobilità ridotta",
   },
-  "Salon cinéma avec vidéoprojecteur XXL, système audio et canapé-lit": {
-    en: "Cinema lounge with XXL projector, sound system and sofa bed",
-    de: "Kino-Wohnzimmer mit XXL-Beamer, Soundsystem und Schlafsofa",
-    es: "Salón cine con videoproyector XXL, equipo de sonido y sofá cama",
-    it: "Salotto cinema con videoproiettore XXL, impianto audio e divano letto",
+  "Salon cinéma avec vidéoprojecteur XXL et système audio": {
+    en: "Cinema lounge with XXL projector and sound system",
+    de: "Kino-Wohnzimmer mit XXL-Beamer und Soundsystem",
+    es: "Salón cine con videoproyector XXL y equipo de sonido",
+    it: "Salotto cinema con videoproiettore XXL e impianto audio",
   },
   "Espace gaming : PlayStation 3 et borne d'arcade rétro": {
     en: "Gaming area: PlayStation 3 and retro arcade machine",
@@ -7091,11 +7094,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "🛏️ Camas y ropa de cama",
     it: "🛏️ Letti e biancheria",
   },
-  "• 🛏️ Chambre avec lit queen size, literie en coton\n• 🛋️ Canapé-lit dans le salon\n• 👶 Lit bébé disponible\n• ➕ Oreillers et couvertures supplémentaires\n• 👕 Armoire, cintres et fer à repasser": {
-    en: "• 🛏️ Bedroom with queen-size bed, cotton bedding\n• 🛋️ Sofa bed in the lounge\n• 👶 Baby cot available\n• ➕ Extra pillows and blankets\n• 👕 Wardrobe, hangers and iron",
-    de: "• 🛏️ Schlafzimmer mit Queen-Size-Bett, Bettwäsche aus Baumwolle\n• 🛋️ Schlafsofa im Wohnzimmer\n• 👶 Babybett verfügbar\n• ➕ Zusätzliche Kissen und Decken\n• 👕 Kleiderschrank, Kleiderbügel und Bügeleisen",
-    es: "• 🛏️ Dormitorio con cama queen size, ropa de cama de algodón\n• 🛋️ Sofá cama en el salón\n• 👶 Cuna disponible\n• ➕ Almohadas y mantas adicionales\n• 👕 Armario, perchas y plancha",
-    it: "• 🛏️ Camera con letto queen size, biancheria in cotone\n• 🛋️ Divano letto in salotto\n• 👶 Lettino per neonati disponibile\n• ➕ Cuscini e coperte aggiuntivi\n• 👕 Armadio, grucce e ferro da stiro",
+  "• 🛏️ Chambre avec lit queen size, literie en coton\n• 👶 Lit bébé disponible\n• ➕ Oreillers et couvertures supplémentaires\n• 👕 Armoire, cintres et fer à repasser": {
+    en: "• 🛏️ Bedroom with queen-size bed, cotton bedding\n• 👶 Baby cot available\n• ➕ Extra pillows and blankets\n• 👕 Wardrobe, hangers and iron",
+    de: "• 🛏️ Schlafzimmer mit Queen-Size-Bett, Bettwäsche aus Baumwolle\n• 👶 Babybett verfügbar\n• ➕ Zusätzliche Kissen und Decken\n• 👕 Kleiderschrank, Kleiderbügel und Bügeleisen",
+    es: "• 🛏️ Dormitorio con cama queen size, ropa de cama de algodón\n• 👶 Cuna disponible\n• ➕ Almohadas y mantas adicionales\n• 👕 Armario, perchas y plancha",
+    it: "• 🛏️ Camera con letto queen size, biancheria in cotone\n• 👶 Lettino per neonati disponibile\n• ➕ Cuscini e coperte aggiuntivi\n• 👕 Armadio, grucce e ferro da stiro",
   },
   "La cuisine est équipée pour préparer vos repas :\n\n• 🔥 Cuisinière gaz et four\n• 🍲 Four à micro-ondes\n• ❄️ Réfrigérateur et congélateur\n• ☕ Cafetière et bouilloire\n• 🍴 Vaisselle, couverts, verres à vin, casseroles et poêles\n• 🧂 Huile, sel et poivre fournis\n• 🪑 Table à manger": {
     en: "The kitchen is equipped for preparing your meals:\n\n• 🔥 Gas cooker and oven\n• 🍲 Microwave\n• ❄️ Fridge and freezer\n• ☕ Coffee maker and kettle\n• 🍴 Crockery, cutlery, wine glasses, pots and pans\n• 🧂 Oil, salt and pepper provided\n• 🪑 Dining table",

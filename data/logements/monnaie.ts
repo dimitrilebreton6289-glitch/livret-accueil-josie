@@ -67,7 +67,8 @@ export const monnaie: Logement = {
         "Salle de douche avec lavabo",
       ],
       etage2: [
-        "Chambre avec lit double et lavabo",
+        "Chambre avec lit king size et lavabo",
+        "Deux chambres avec un lit simple chacune",
         "Douche sous les toits, accès par une échelle de meunier",
         "WC",
       ],

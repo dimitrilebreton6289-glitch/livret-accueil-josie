@@ -7,7 +7,7 @@ import { memorial } from "./memorial";
  * et 25 min des plages. Cour privative avec parking et portail électrique.
  *
  * D'après l'annonce Airbnb 1202631215226502834 (hôte Benoit) : 4 voyageurs,
- * chambre avec lit queen size + canapé-lit dans le salon, lit bébé. Salon
+ * chambre avec lit queen size (pas de canapé-lit, confirmé le 2026-12-03), lit bébé. Salon
  * cinéma avec vidéoprojecteur XXL (Netflix, Disney+, Canal+… pas de Prime
  * Video), PS3 et borne d'arcade rétro, système audio. Jacuzzi privatif avec
  * vidéoprojecteur (avril → octobre), INCLUS sans supplément : les voyageurs
@@ -91,7 +91,7 @@ export const cinema: Logement = {
       "Le dépôt de bagages est possible, sous réserve de disponibilité du logement. Merci d'en faire la demande en amont afin que nous puissions vous confirmer la faisabilité.",
     decouverte: {
       rdc: [
-        "Salon cinéma avec vidéoprojecteur XXL, système audio et canapé-lit",
+        "Salon cinéma avec vidéoprojecteur XXL et système audio",
         "Espace gaming : PlayStation 3 et borne d'arcade rétro",
         "Chambre spacieuse avec lit queen size et armoire",
         "Cuisine équipée avec table à manger",
@@ -162,7 +162,7 @@ export const cinema: Logement = {
       {
         titre: "🛏️ Couchage & linge",
         contenu:
-          "• 🛏️ Chambre avec lit queen size, literie en coton\n• 🛋️ Canapé-lit dans le salon\n• 👶 Lit bébé disponible\n• ➕ Oreillers et couvertures supplémentaires\n• 👕 Armoire, cintres et fer à repasser",
+          "• 🛏️ Chambre avec lit queen size, literie en coton\n• 👶 Lit bébé disponible\n• ➕ Oreillers et couvertures supplémentaires\n• 👕 Armoire, cintres et fer à repasser",
       },
       {
         titre: "🍳 Cuisine",
@@ -236,7 +236,6 @@ export const cinema: Logement = {
     "Borne d'arcade",
     "Jacuzzi privatif inclus (avril → octobre)",
     "Lit queen size",
-    "Canapé-lit",
     "Lit bébé",
     "Cuisine équipée",
     "Cuisinière gaz",
