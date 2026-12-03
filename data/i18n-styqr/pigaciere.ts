@@ -32,11 +32,11 @@ export const pigaciereTr: Record<string, Tr> = {
     es: "Abra la puerta con la llave. ¡Bienvenido a casa! 🙂",
     it: "Aprite la porta con la chiave. Benvenuti a casa! 🙂",
   },
-  "Stationnement payant en journée (9h-12h30 et 14h-19h) rue de la Pigacière, rue de la Délivrande et rue Doyen Morière.\nParkings souterrains payants : Mairie, Château et Paul Doumer. Tarifs : indigoneo.fr": {
-    en: "Paid street parking during the day (9 a.m.–12.30 p.m. and 2–7 p.m.) on rue de la Pigacière, rue de la Délivrande and rue Doyen Morière.\nPaid underground car parks: Mairie, Château and Paul Doumer. Rates: indigoneo.fr",
-    de: "Gebührenpflichtiges Parken tagsüber (9–12:30 Uhr und 14–19 Uhr) in der Rue de la Pigacière, Rue de la Délivrande und Rue Doyen Morière.\nGebührenpflichtige Tiefgaragen: Mairie, Château und Paul Doumer. Tarife: indigoneo.fr",
-    es: "Aparcamiento de pago durante el día (9 h-12.30 h y 14 h-19 h) en la rue de la Pigacière, la rue de la Délivrande y la rue Doyen Morière.\nAparcamientos subterráneos de pago: Mairie, Château y Paul Doumer. Tarifas: indigoneo.fr",
-    it: "Parcheggio a pagamento di giorno (9-12.30 e 14-19) in rue de la Pigacière, rue de la Délivrande e rue Doyen Morière.\nParcheggi sotterranei a pagamento: Mairie, Château e Paul Doumer. Tariffe: indigoneo.fr",
+  "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue de la Pigacière, rue de la Délivrande et rue Doyen Morière.\nParkings souterrains payants : Mairie, Château et Paul Doumer. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.": {
+    en: "Paid street parking during the day (9:30 a.m.–12.30 p.m. and 2–7 p.m.) on rue de la Pigacière, rue de la Délivrande and rue Doyen Morière.\nPaid underground car parks: Mairie, Château and Paul Doumer. Rates: indigoneo.fr\nOn-street parking: 1 hour free on Wednesdays and 2 hours free on Saturdays.",
+    de: "Gebührenpflichtiges Parken tagsüber (9:30–12:30 Uhr und 14–19 Uhr) in der Rue de la Pigacière, Rue de la Délivrande und Rue Doyen Morière.\nGebührenpflichtige Tiefgaragen: Mairie, Château und Paul Doumer. Tarife: indigoneo.fr\nParken am Straßenrand: mittwochs 1 Stunde und samstags 2 Stunden gratis.",
+    es: "Aparcamiento de pago durante el día (9:30-12.30 h y 14 h-19 h) en la rue de la Pigacière, la rue de la Délivrande y la rue Doyen Morière.\nAparcamientos subterráneos de pago: Mairie, Château y Paul Doumer. Tarifas: indigoneo.fr\nEn la calle: 1 hora gratis los miércoles y 2 horas gratis los sábados.",
+    it: "Parcheggio a pagamento di giorno (9:30-12.30 e 14-19) in rue de la Pigacière, rue de la Délivrande e rue Doyen Morière.\nParcheggi sotterranei a pagamento: Mairie, Château e Paul Doumer. Tariffe: indigoneo.fr\nParcheggio su strada: 1 ora gratuita il mercoledì e 2 ore gratuite il sabato.",
   },
   "Coin bureau": {
     en: "Desk area",

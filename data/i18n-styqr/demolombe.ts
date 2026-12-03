@@ -44,11 +44,11 @@ export const demolombeTr: Record<string, Tr> = {
     es: "Suba hasta la 3.ª planta y gire a la derecha por el pasillo: su puerta está a la izquierda en el rellano. ¡Bienvenido a casa! 🙂",
     it: "Salite fino al 3° piano, poi girate a destra nel corridoio: la vostra porta è a sinistra sul pianerottolo. Benvenuti a casa! 🙂",
   },
-  "Stationnement payant en journée (9h-12h30 et 14h-19h) rue Demolombe, rue aux Namps, rue des Croisiers et rue Pasteur.\nParkings souterrains payants : Mairie et Paul Doumer. Tarifs : indigoneo.fr": {
-    en: "Paid street parking during the day (9 a.m.–12.30 p.m. and 2–7 p.m.) on rue Demolombe, rue aux Namps, rue des Croisiers and rue Pasteur.\nPaid underground car parks: Mairie and Paul Doumer. Rates: indigoneo.fr",
-    de: "Gebührenpflichtiges Parken tagsüber (9–12:30 Uhr und 14–19 Uhr) in der Rue Demolombe, Rue aux Namps, Rue des Croisiers und Rue Pasteur.\nGebührenpflichtige Tiefgaragen: Mairie und Paul Doumer. Tarife: indigoneo.fr",
-    es: "Aparcamiento de pago durante el día (9 h-12.30 h y 14 h-19 h) en la rue Demolombe, rue aux Namps, rue des Croisiers y rue Pasteur.\nAparcamientos subterráneos de pago: Mairie y Paul Doumer. Tarifas: indigoneo.fr",
-    it: "Parcheggio a pagamento di giorno (9-12.30 e 14-19) in rue Demolombe, rue aux Namps, rue des Croisiers e rue Pasteur.\nParcheggi sotterranei a pagamento: Mairie e Paul Doumer. Tariffe: indigoneo.fr",
+  "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue Demolombe, rue aux Namps, rue des Croisiers et rue Pasteur.\nParkings souterrains payants : Mairie et Paul Doumer. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.": {
+    en: "Paid street parking during the day (9:30 a.m.–12.30 p.m. and 2–7 p.m.) on rue Demolombe, rue aux Namps, rue des Croisiers and rue Pasteur.\nPaid underground car parks: Mairie and Paul Doumer. Rates: indigoneo.fr\nOn-street parking: 1 hour free on Wednesdays and 2 hours free on Saturdays.",
+    de: "Gebührenpflichtiges Parken tagsüber (9:30–12:30 Uhr und 14–19 Uhr) in der Rue Demolombe, Rue aux Namps, Rue des Croisiers und Rue Pasteur.\nGebührenpflichtige Tiefgaragen: Mairie und Paul Doumer. Tarife: indigoneo.fr\nParken am Straßenrand: mittwochs 1 Stunde und samstags 2 Stunden gratis.",
+    es: "Aparcamiento de pago durante el día (9:30-12.30 h y 14 h-19 h) en la rue Demolombe, rue aux Namps, rue des Croisiers y rue Pasteur.\nAparcamientos subterráneos de pago: Mairie y Paul Doumer. Tarifas: indigoneo.fr\nEn la calle: 1 hora gratis los miércoles y 2 horas gratis los sábados.",
+    it: "Parcheggio a pagamento di giorno (9:30-12.30 e 14-19) in rue Demolombe, rue aux Namps, rue des Croisiers e rue Pasteur.\nParcheggi sotterranei a pagamento: Mairie e Paul Doumer. Tariffe: indigoneo.fr\nParcheggio su strada: 1 ora gratuita il mercoledì e 2 ore gratuite il sabato.",
   },
   "Studio au 3e étage, sans ascenseur": {
     en: "Studio on the 3rd floor, no lift",

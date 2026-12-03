@@ -44,11 +44,11 @@ export const saintpatriceTr: Record<string, Tr> = {
     es: "Tome la primera a la izquierda y suba a la 1.ª planta: su puerta es la primera a la izquierda. Abra con la llave. ¡Bienvenido a casa! 🙂",
     it: "Prendete la prima a sinistra e salite al 1° piano: la vostra porta è la prima a sinistra. Aprite con la chiave. Benvenuti! 🙂",
   },
-  "Stationnement payant en journée (9h-12h30 et 14h-19h) rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale et rue Saint-Malo.": {
-    en: "Paid street parking during the day (9 a.m.–12:30 p.m. and 2–7 p.m.) on rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale and rue Saint-Malo.",
-    de: "Gebührenpflichtiges Parken tagsüber (9–12:30 und 14–19 Uhr) in der rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale und rue Saint-Malo.",
-    es: "Aparcamiento de pago durante el día (9-12:30 h y 14-19 h) en la rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale y rue Saint-Malo.",
-    it: "Parcheggio a pagamento di giorno (9-12:30 e 14-19) in rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale e rue Saint-Malo.",
+  "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale et rue Saint-Malo.\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.": {
+    en: "Paid street parking during the day (9:30 a.m.–12:30 p.m. and 2–7 p.m.) on rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale and rue Saint-Malo.\nOn-street parking: 1 hour free on Wednesdays and 2 hours free on Saturdays.",
+    de: "Gebührenpflichtiges Parken tagsüber (9:30–12:30 und 14–19 Uhr) in der rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale und rue Saint-Malo.\nParken am Straßenrand: mittwochs 1 Stunde und samstags 2 Stunden gratis.",
+    es: "Aparcamiento de pago durante el día (9:30-12:30 h y 14-19 h) en la rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale y rue Saint-Malo.\nEn la calle: 1 hora gratis los miércoles y 2 horas gratis los sábados.",
+    it: "Parcheggio a pagamento di giorno (9:30-12:30 e 14-19) in rue du Docteur Guillet, rue Saint-Patrice, rue du Marché, rue Royale e rue Saint-Malo.\nParcheggio su strada: 1 ora gratuita il mercoledì e 2 ore gratuite il sabato.",
   },
   "Pièce de vie lumineuse, récemment refaite": {
     en: "Bright, recently renovated living space",

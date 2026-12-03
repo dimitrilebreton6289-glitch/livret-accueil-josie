@@ -76,7 +76,7 @@ export const RUE_BASSE_LAVERIES: Lieu[] = [
 
 /** Stationnement autour du 43 rue Basse (texte StyQR, identique pour L'appart et Loft). */
 export const RUE_BASSE_PARKING =
-  "Stationnement payant en journée (9h-12h30 et 14h-19h) rue Basse, rue des Prairies Saint-Gilles et rue Buquet.\nStationnement gratuit place de la Reine Mathilde, rue de Calix, rue Richard Lenoir et rue des Chanoines.\nParkings souterrains payants : Mairie, Château, Paul Doumer et place de la République. Tarifs : indigoneo.fr";
+  "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue Basse, rue des Prairies Saint-Gilles et rue Buquet.\nStationnement gratuit place de la Reine Mathilde, rue de Calix, rue Richard Lenoir et rue des Chanoines.\nParkings souterrains payants : Mairie, Château, Paul Doumer et place de la République. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.";
 
 /** Quartier du 43 rue Basse (partagé avec Loft). */
 export const RUE_BASSE_QUARTIER: Logement["quartier"] = {

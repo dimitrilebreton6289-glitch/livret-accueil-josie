@@ -113,7 +113,7 @@ export const caponiere46 = {
   /** Wifi commun à Numéro 4, Numéro 7 et Duplex (Vert a sa propre box). */
   wifi: { reseau: "Livebox-700E", motDePasse: "BNB-CAPONIERE-46" },
   parking:
-    "Stationnement payant en journée (9h-12h30 et 14h-19h) rue Caponière, rue de l'Abbatiale, rue de Bayeux, place de l'Ancienne Boucherie et rue Guillaume le Conquérant.\nStationnement gratuit rue Neuve Bourg l'Abbé, rue de Bretagne et rue Caponière (à partir du bar-tabac).\nParkings souterrains payants : Mairie, Château, Paul Doumer et place de la République. Tarifs : indigoneo.fr",
+    "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue Caponière, rue de l'Abbatiale, rue de Bayeux, place de l'Ancienne Boucherie et rue Guillaume le Conquérant.\nStationnement gratuit rue Neuve Bourg l'Abbé, rue de Bretagne et rue Caponière (à partir du bar-tabac).\nParkings souterrains payants : Mairie, Château, Paul Doumer et place de la République. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.",
   bagages:
     "Le dépôt de bagages est possible, sous réserve de disponibilité du logement. Merci d'en faire la demande en amont afin que nous puissions vous confirmer la faisabilité.",
   arriveeAnticipee: {

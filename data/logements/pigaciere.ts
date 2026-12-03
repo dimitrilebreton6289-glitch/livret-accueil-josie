@@ -123,7 +123,7 @@ export const pigaciere: Logement = {
       url: "https://buy.stripe.com/8x2eVeef67fzgtB3qd7ss0i",
     },
     parking:
-      "Stationnement payant en journée (9h-12h30 et 14h-19h) rue de la Pigacière, rue de la Délivrande et rue Doyen Morière.\nParkings souterrains payants : Mairie, Château et Paul Doumer. Tarifs : indigoneo.fr",
+      "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue de la Pigacière, rue de la Délivrande et rue Doyen Morière.\nParkings souterrains payants : Mairie, Château et Paul Doumer. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.",
     bagages:
       "Le dépôt de bagages est possible, sous réserve de disponibilité du logement. Merci d'en faire la demande en amont afin que nous puissions vous confirmer la faisabilité.",
     decouverte: {

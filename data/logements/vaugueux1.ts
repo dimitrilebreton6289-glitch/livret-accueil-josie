@@ -71,7 +71,7 @@ export const vaugueux1: Logement = {
       url: "https://buy.stripe.com/8x2eVeef67fzgtB3qd7ss0i",
     },
     parking:
-      "Stationnement payant en journée (de 9h à 12h30 et de 14h à 19h) dans les rues Graindorge, du Vaugueux, avenue de la Libération et Montoir-Poissonnerie.\nParkings souterrains payants : Mairie, Château, Paul Doumer.\nTarifs des parkings : indigoneo.fr",
+      "Stationnement payant en journée (de 9h30 à 12h30 et de 14h à 19h) dans les rues Graindorge, du Vaugueux, avenue de la Libération et Montoir-Poissonnerie.\nParkings souterrains payants : Mairie, Château, Paul Doumer.\nTarifs des parkings : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.",
     bagages:
       "Dépôt de bagages possible, sous réserve de disponibilité du logement et sur demande préalable.",
     decouverte: {

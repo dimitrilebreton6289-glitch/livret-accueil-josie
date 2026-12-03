@@ -142,7 +142,7 @@ export const gemare: Logement = {
       url: "https://buy.stripe.com/8x2eVeef67fzgtB3qd7ss0i",
     },
     parking:
-      "Stationnement payant en journée (9h-12h30 et 14h-19h) passage du Grand Turc, rue Demolombe, rue Saint-Laurent, rue de Geôle et parking des Quatrans.\nParkings souterrains payants : Mairie, Paul Doumer, République et Château. Tarifs : indigoneo.fr",
+      "Stationnement payant en journée (9h30-12h30 et 14h-19h) passage du Grand Turc, rue Demolombe, rue Saint-Laurent, rue de Geôle et parking des Quatrans.\nParkings souterrains payants : Mairie, Paul Doumer, République et Château. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.",
     bagages:
       "Le dépôt de bagages est possible, sous réserve de disponibilité du logement. Merci d'en faire la demande en amont afin que nous puissions vous confirmer la faisabilité.",
     decouverte: {

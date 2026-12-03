@@ -57,11 +57,11 @@ export const chezjohanTr: Record<string, Tr> = {
     es: "Suba a la 3.ª y última planta. Abra la puerta con la llave, utilizando únicamente la cerradura situada encima de la manilla. ¡Bienvenido a casa! 🙂",
     it: "Salite al 3° e ultimo piano. Aprite la porta con la chiave, usando solo la serratura sopra la maniglia. Benvenuti a casa! 🙂",
   },
-  "Stationnement payant en journée (9h-12h30 et 14h-19h) rue Quincampoix, rue Demolombe, rue Pasteur et rue Froide.\nParkings souterrains payants : Mairie, Château et Paul Doumer. Tarifs : indigoneo.fr": {
-    en: "Paid street parking during the day (9am-12:30pm and 2pm-7pm) on rue Quincampoix, rue Demolombe, rue Pasteur and rue Froide.\nPaid underground car parks: Mairie, Château and Paul Doumer. Rates: indigoneo.fr",
-    de: "Gebührenpflichtiges Parken tagsüber (9-12:30 Uhr und 14-19 Uhr) in der rue Quincampoix, rue Demolombe, rue Pasteur und rue Froide.\nGebührenpflichtige Tiefgaragen: Mairie, Château und Paul Doumer. Tarife: indigoneo.fr",
-    es: "Aparcamiento de pago durante el día (9h-12h30 y 14h-19h) en la rue Quincampoix, rue Demolombe, rue Pasteur y rue Froide.\nAparcamientos subterráneos de pago: Mairie, Château y Paul Doumer. Tarifas: indigoneo.fr",
-    it: "Parcheggio a pagamento durante il giorno (9-12:30 e 14-19) in rue Quincampoix, rue Demolombe, rue Pasteur e rue Froide.\nParcheggi sotterranei a pagamento: Mairie, Château e Paul Doumer. Tariffe: indigoneo.fr",
+  "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue Quincampoix, rue Demolombe, rue Pasteur et rue Froide.\nParkings souterrains payants : Mairie, Château et Paul Doumer. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.": {
+    en: "Paid street parking during the day (9:30 a.m.-12:30pm and 2pm-7pm) on rue Quincampoix, rue Demolombe, rue Pasteur and rue Froide.\nPaid underground car parks: Mairie, Château and Paul Doumer. Rates: indigoneo.fr\nOn-street parking: 1 hour free on Wednesdays and 2 hours free on Saturdays.",
+    de: "Gebührenpflichtiges Parken tagsüber (9:30-12:30 Uhr und 14-19 Uhr) in der rue Quincampoix, rue Demolombe, rue Pasteur und rue Froide.\nGebührenpflichtige Tiefgaragen: Mairie, Château und Paul Doumer. Tarife: indigoneo.fr\nParken am Straßenrand: mittwochs 1 Stunde und samstags 2 Stunden gratis.",
+    es: "Aparcamiento de pago durante el día (9:30-12h30 y 14h-19h) en la rue Quincampoix, rue Demolombe, rue Pasteur y rue Froide.\nAparcamientos subterráneos de pago: Mairie, Château y Paul Doumer. Tarifas: indigoneo.fr\nEn la calle: 1 hora gratis los miércoles y 2 horas gratis los sábados.",
+    it: "Parcheggio a pagamento durante il giorno (9:30-12:30 e 14-19) in rue Quincampoix, rue Demolombe, rue Pasteur e rue Froide.\nParcheggi sotterranei a pagamento: Mairie, Château e Paul Doumer. Tariffe: indigoneo.fr\nParcheggio su strada: 1 ora gratuita il mercoledì e 2 ore gratuite il sabato.",
   },
   "Pièce de vie avec salon, espace repas et cuisine équipée (four, micro-ondes, plaques, hotte, réfrigérateur et machine Nespresso)": {
     en: "Living area with lounge, dining area and equipped kitchen (oven, microwave, hob, extractor hood, fridge and Nespresso machine)",

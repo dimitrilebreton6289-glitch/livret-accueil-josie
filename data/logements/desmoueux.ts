@@ -149,7 +149,7 @@ export const desmoueux: Logement = {
       url: "https://buy.stripe.com/8x2eVeef67fzgtB3qd7ss0i",
     },
     parking:
-      "Stationnement gratuit rue Desmoueux, avenue de Bagatelle, rue du Docteur Leverrier, rue du XXe Siècle, rue du Docteur Rayer et rue de l'Académie.\nStationnement payant (9h-12h30 et 14h-19h) place de la Mare et fossés Saint-Julien.\nParking souterrain payant : Mairie. Tarifs : indigoneo.fr",
+      "Stationnement gratuit rue Desmoueux, avenue de Bagatelle, rue du Docteur Leverrier, rue du XXe Siècle, rue du Docteur Rayer et rue de l'Académie.\nStationnement payant (9h30-12h30 et 14h-19h) place de la Mare et fossés Saint-Julien.\nParking souterrain payant : Mairie. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.",
     bagages:
       "Le dépôt de bagages est possible, sous réserve de disponibilité du logement. Merci d'en faire la demande en amont afin que nous puissions vous confirmer la faisabilité.",
     decouverte: {
