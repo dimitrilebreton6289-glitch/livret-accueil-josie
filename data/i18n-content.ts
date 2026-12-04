@@ -1727,6 +1727,12 @@ export const BASE_CONTENT: Record<string, Tr> = {
       es: "Para encender los radiadores, pulse el botón on/off y ajuste la temperatura con las flechas. Le rogamos que limite el consumo.",
       it: "Per accendere i radiatori, premete il tasto on/off e regolate la temperatura con le frecce. Vi preghiamo di limitare i consumi.",
     },
+  "La plaque est à induction, avec deux foyers : un en haut et un en bas. Les boutons sont tactiles. Si la plaque se verrouille, restez appuyé longuement sur le cadenas afin de la déverrouiller.\n⚠️ Foyer du haut : l'affichage de la puissance a un défaut et s'affiche mal, mais le foyer fonctionne normalement. Réglez simplement la puissance avec les boutons + et −.": {
+    en: "This is an induction hob with two cooking zones: one at the top and one at the bottom. The controls are touch-sensitive. If the hob locks, press and hold the padlock to unlock it.\n⚠️ Top zone: the power display is faulty and shows incorrectly, but the zone works normally. Just set the power with the + and − buttons.",
+    de: "Das Induktionskochfeld hat zwei Kochzonen: eine oben und eine unten. Die Bedienung erfolgt per Touch. Falls das Kochfeld gesperrt ist, halten Sie das Schloss-Symbol lange gedrückt, um es zu entsperren.\n⚠️ Obere Kochzone: Die Leistungsanzeige ist defekt und zeigt falsch an, die Kochzone funktioniert aber normal. Stellen Sie die Leistung einfach mit den Tasten + und − ein.",
+    es: "La placa es de inducción, con dos zonas de cocción: una arriba y otra abajo. Los mandos son táctiles. Si la placa se bloquea, mantenga pulsado el candado para desbloquearla.\n⚠️ Zona superior: el indicador de potencia está defectuoso y se ve mal, pero la zona funciona con normalidad. Simplemente ajuste la potencia con los botones + y −.",
+    it: "Il piano cottura è a induzione, con due zone: una in alto e una in basso. I comandi sono a sfioramento. Se il piano si blocca, tenete premuto a lungo il lucchetto per sbloccarlo.\n⚠️ Zona in alto: il display della potenza è difettoso e si legge male, ma la zona funziona normalmente. Regolate semplicemente la potenza con i tasti + e −.",
+  },
   "🍳 Plaque de cuisson": {
     en: "🍳 Hob",
     de: "🍳 Kochfeld",

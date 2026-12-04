@@ -88,7 +88,7 @@ export const mer: Logement = {
       {
         titre: "🍳 Plaque de cuisson",
         contenu:
-          "Les boutons sont tactiles. Si la plaque se verrouille, restez appuyé longuement sur le cadenas afin de la déverrouiller.",
+          "La plaque est à induction, avec deux foyers : un en haut et un en bas. Les boutons sont tactiles. Si la plaque se verrouille, restez appuyé longuement sur le cadenas afin de la déverrouiller.\n⚠️ Foyer du haut : l'affichage de la puissance a un défaut et s'affiche mal, mais le foyer fonctionne normalement. Réglez simplement la puissance avec les boutons + et −.",
       },
       {
         titre: "☕ Machine à café",
