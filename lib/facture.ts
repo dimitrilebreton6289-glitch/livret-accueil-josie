@@ -24,6 +24,7 @@ export type DonneesFacture = {
   total: number;
   menage: number;
   taxe: number;
+  autres?: { libelle: string; montant: number }[];
   devise: string;
 };
 

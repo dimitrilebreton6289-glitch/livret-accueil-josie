@@ -66,6 +66,8 @@ export default function Facture({ livret, logement, adresse }: { livret: string;
   const d = donnees;
   const nuits = nombreNuits(d.arrivee, d.depart);
   const euros = (v: number) => montant(v, d.devise, locale);
+  const autres = d.autres ?? [];
+  const hebergement = autres.reduce((reste, l) => reste - l.montant, d.total - d.menage - d.taxe);
   const client = [
     champs.societe,
     champs.nom,
@@ -89,9 +91,10 @@ export default function Facture({ livret, logement, adresse }: { livret: string;
       t("reservation", { numero: d.reservation }),
     ],
     lignes: [
-      { libelle: `${t("hebergement")} (${t("nuits", { n: nuits })})`, montant: euros(d.total - d.menage - d.taxe) },
+      { libelle: `${t("hebergement")} (${t("nuits", { n: nuits })})`, montant: euros(hebergement) },
       ...(d.menage > 0 ? [{ libelle: t("menage"), montant: euros(d.menage) }] : []),
       ...(d.taxe > 0 ? [{ libelle: t("taxe"), montant: euros(d.taxe) }] : []),
+      ...autres.map((l) => ({ libelle: l.libelle, montant: euros(l.montant) })),
     ],
     total: { libelle: t("total"), montant: euros(d.total) },
     fichier: `facture-${d.numero}.pdf`,
