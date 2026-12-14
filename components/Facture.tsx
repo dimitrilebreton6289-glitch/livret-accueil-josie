@@ -44,7 +44,7 @@ export default function Facture({ livret, logement, adresse }: { livret: string;
         const j = (await res.json()) as DonneesFacture & { ok: boolean };
         if (!j.ok || !(HOSTAWAY[livret] ?? []).includes(String(j.listingId))) return setEtat("absent");
         setDonnees(j);
-        setChamps((c) => ({ ...c, nom: j.nom, adresse: j.adresse, ville: j.ville, pays: j.pays }));
+        setChamps((c) => ({ ...c, nom: j.nom, adresse: j.adresse, ville: j.ville, pays: /^[A-Z]{2}$/.test(j.pays) ? (new Intl.DisplayNames([locale], { type: "region" }).of(j.pays) ?? j.pays) : j.pays }));
         setEtat("ok");
       } catch {
         if (actif) setEtat("erreur");
@@ -53,7 +53,7 @@ export default function Facture({ livret, logement, adresse }: { livret: string;
     return () => {
       actif = false;
     };
-  }, [livret]);
+  }, [livret, locale]);
 
   if (etat !== "ok" || !donnees) {
     return (
