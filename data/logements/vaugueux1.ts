@@ -20,8 +20,6 @@ export const vaugueux1: Logement = {
   coords: [49.1852, -0.3599],
   cover: "/logements/vaugueux1/cover.jpg",
 
-  // Même portail (serrure cassée) que Vaugueux 2 : on réutilise la vidéo traduite.
-  videos: caen.videos,
 
   motAccueil: {
     fr: "Bienvenue au cœur du Vaugueux, le quartier historique et gourmand de Caen ! Ce duplex est idéalement situé : l'hyper-centre et l'université sont à 5 minutes à pied, au milieu des meilleurs restaurants de la ville. Très bon séjour à Caen ! ⚓",
@@ -38,7 +36,7 @@ export const vaugueux1: Logement = {
     checkinExpress: [
       "Duplex : salon-séjour et cuisine au rez-de-chaussée, chambre à l'étage",
       "Accès par un portillon vert, au fond du passage du 18 rue Graindorge",
-      "⚠️ Serrure du portail cassée : ouvrez le portail directement à la poignée (une vidéo est disponible dans Infos pratiques)",
+      "⚠️ Serrure du portail cassée : ouvrez le portail directement à la poignée (vidéo dans les étapes ci-dessous)",
       "Clés dans une boîte à clé à code (le code vous est communiqué le jour de l'arrivée)",
       "Arrivée anticipée possible sur demande préalable",
     ],
@@ -57,8 +55,10 @@ export const vaugueux1: Logement = {
       },
       {
         texte:
-          "⚠️ Le portail d'entrée a une serrure cassée : la clé ne fonctionne pas, mais le portail n'est pas verrouillé. Pour l'ouvrir, actionnez directement la poignée — deux façons sont possibles, montrées dans la vidéo (page Infos pratiques). Pensez à bien refermer le portail derrière vous.",
+          "⚠️ Le portail d'entrée a une serrure cassée : la clé ne fonctionne pas, mais le portail n'est pas verrouillé. Pour l'ouvrir, actionnez directement la poignée — deux façons sont possibles, montrées dans la vidéo ci-dessous. Pensez à bien refermer le portail derrière vous.",
         photo: "/logements/caen/portail-serrure.jpg",
+        video: "/logements/caen/portail.mp4",
+        videoPortrait: true,
       },
       {
         texte:

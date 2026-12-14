@@ -123,7 +123,7 @@ export interface Logement {
     /** Code de la boîte à clé (affiché en évidence). Optionnel. */
     codeBoite?: string;
     /** Guide d'arrivée illustré : étapes numérotées avec photo optionnelle. */
-    etapes?: { texte: string; photo?: string }[];
+    etapes?: { texte: string; photo?: string; /** Vidéo affichée sous l'étape (MP4 ou YouTube). */ video?: string; videoPortrait?: boolean }[];
     /** Vidéo d'accès au logement (URL YouTube/Vimeo/MP4), affichée dans le check-in. */
     video?: string;
     /** Force le cadre vertical pour `video` (MP4 filmé au téléphone). */

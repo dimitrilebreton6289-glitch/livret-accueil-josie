@@ -98,6 +98,11 @@ export default async function ArriveePage({
                       className="mt-2 w-full rounded-tile object-cover shadow-[0_2px_12px_rgba(58,46,41,0.08)]"
                     />
                   )}
+                  {e.video && (
+                    <div className="mt-2">
+                      <VideoEmbed url={e.video} title={pick(e.texte, locale)} portrait={e.videoPortrait} />
+                    </div>
+                  )}
                 </li>
               ))}
             </ol>
