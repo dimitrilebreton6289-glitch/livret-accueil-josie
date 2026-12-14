@@ -2,12 +2,22 @@
 
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { chargerInfo } from "@/lib/sejour";
+import { API_LIVRET, chargerInfo } from "@/lib/sejour";
 import FormulaireSejour from "@/components/FormulaireSejour";
 import { livretDeListing } from "@/data/hostaway";
 
 /** Pages du livret qu'un lien de séjour peut ouvrir directement (…&page=depart). */
-const PAGES = ["arrivee", "depart", "pratique", "autour", "numeros", "services"];
+const PAGES = ["arrivee", "depart", "pratique", "autour", "numeros", "services", "facture"];
+
+/**
+ * La facture reste accessible un an après le départ, alors que le séjour
+ * expire le lendemain : on demande le logement à la route de la facture.
+ */
+function chargerFacture(r: string, c: string): Promise<{ listingId: string } | null> {
+  return fetch(`${API_LIVRET}/facture?r=${encodeURIComponent(r)}&c=${encodeURIComponent(c)}`, { cache: "no-store" })
+    .then((res) => (res.ok ? res.json() : null))
+    .catch(() => null);
+}
 
 /** Retrouve le livret de la réservation (lien universel Hostaway) et l'ouvre. */
 export default function RedirectionSejour() {
@@ -27,7 +37,7 @@ export default function RedirectionSejour() {
       setFormulaire(true);
       return;
     }
-    chargerInfo(r, c).then((info) => {
+    (demande === "facture" ? chargerFacture(r, c) : chargerInfo(r, c)).then((info) => {
       const livret = info ? livretDeListing(String(info.listingId)) : undefined;
       if (!livret) {
         setErreur(true);
