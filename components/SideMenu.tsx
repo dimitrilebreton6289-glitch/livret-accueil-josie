@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { X, Home, type LucideIcon } from "lucide-react";
+import { X, Home, ReceiptText, type LucideIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SECTIONS } from "@/lib/sections";
@@ -86,6 +86,7 @@ export default function SideMenu({
               />
             ),
           )}
+          <MenuLink href={`${base}/facture`} icon={ReceiptText} label={t("facture")} onNavigate={onClose} />
         </ul>
 
         <div className="mt-auto border-t border-cream-deep pt-4">

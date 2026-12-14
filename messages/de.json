@@ -13,6 +13,7 @@
     "no": "Nein"
   },
   "Nav": {
+    "facture": "Meine Rechnung",
     "appTitle": "Willkommensmappe",
     "home": "Start",
     "map": "Karte",
@@ -263,5 +264,33 @@
     "reseau": "Überprüfung derzeit nicht möglich. Bitte versuchen Sie es gleich noch einmal.",
     "options": "Frühe Anreise oder später Check-out?",
     "whatsapp": "Eine Frage? Schreiben Sie uns per WhatsApp"
+  },
+  "Facture": {
+    "titre": "Meine Rechnung",
+    "intro": "Mit Ihrer Buchung vorausgefüllt. Bitte korrigieren Sie Ihre Angaben bei Bedarf.",
+    "chargement": "Wird geladen…",
+    "absent": "Um Ihre Rechnung zu sehen, öffnen Sie die Gästemappe über den Link in Ihrer Buchungsnachricht oder schreiben Sie uns.",
+    "erreur": "Die Rechnung konnte nicht geladen werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+    "numero": "Rechnung Nr. {numero}",
+    "emisePar": "Ausgestellt von",
+    "factureeA": "Rechnung an",
+    "tvaClient": "USt-IdNr.",
+    "reservation": "Buchung Nr. {numero}",
+    "nuits": "{n, plural, one {# Nacht} other {# Nächte}}",
+    "voyageurs": "{n, plural, one {# Gast} other {# Gäste}}",
+    "hebergement": "Unterkunft",
+    "menage": "Reinigungsgebühr",
+    "taxe": "Kurtaxe",
+    "total": "Gesamt",
+    "manque": "Bitte Name, Adresse und Ort angeben.",
+    "telecharger": "Rechnung herunterladen (PDF)",
+    "champs": {
+      "nom": "Vor- und Nachname",
+      "societe": "Firma (optional)",
+      "adresse": "Adresse",
+      "ville": "PLZ und Ort",
+      "pays": "Land",
+      "tva": "USt-IdNr. (optional)"
+    }
   }
 }

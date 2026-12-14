@@ -13,6 +13,7 @@
     "no": "No"
   },
   "Nav": {
+    "facture": "My invoice",
     "appTitle": "Welcome guide",
     "home": "Home",
     "map": "Map",
@@ -263,5 +264,33 @@
     "reseau": "Unable to check right now. Please try again in a moment.",
     "options": "Early arrival or late check-out?",
     "whatsapp": "Any question? Message us on WhatsApp"
+  },
+  "Facture": {
+    "titre": "My invoice",
+    "intro": "Pre-filled from your booking. Correct your details if needed.",
+    "chargement": "Loading…",
+    "absent": "To see your invoice, open this guide from the link in your booking message, or write to us.",
+    "erreur": "The invoice could not load. Check your connection and try again.",
+    "numero": "Invoice no. {numero}",
+    "emisePar": "Issued by",
+    "factureeA": "Billed to",
+    "tvaClient": "VAT no.",
+    "reservation": "Booking no. {numero}",
+    "nuits": "{n, plural, one {# night} other {# nights}}",
+    "voyageurs": "{n, plural, one {# guest} other {# guests}}",
+    "hebergement": "Accommodation",
+    "menage": "Cleaning fee",
+    "taxe": "Tourist tax",
+    "total": "Total",
+    "manque": "Please fill in name, address and city.",
+    "telecharger": "Download invoice (PDF)",
+    "champs": {
+      "nom": "Full name",
+      "societe": "Company (optional)",
+      "adresse": "Address",
+      "ville": "Postcode and city",
+      "pays": "Country",
+      "tva": "VAT number (optional)"
+    }
   }
 }

@@ -13,6 +13,7 @@
     "no": "No"
   },
   "Nav": {
+    "facture": "La mia fattura",
     "appTitle": "Guida di benvenuto",
     "home": "Home",
     "map": "Mappa",
@@ -263,5 +264,33 @@
     "reseau": "Impossibile verificare al momento. Riprovate tra un istante.",
     "options": "Arrivo anticipato o partenza posticipata?",
     "whatsapp": "Una domanda? Scriveteci su WhatsApp"
+  },
+  "Facture": {
+    "titre": "La mia fattura",
+    "intro": "Compilata con la sua prenotazione. Corregga i suoi dati se necessario.",
+    "chargement": "Caricamento…",
+    "absent": "Per vedere la fattura, apra la guida dal link ricevuto nel messaggio di prenotazione o ci scriva.",
+    "erreur": "Impossibile caricare la fattura. Controlli la connessione e riprovi.",
+    "numero": "Fattura n. {numero}",
+    "emisePar": "Emessa da",
+    "factureeA": "Intestata a",
+    "tvaClient": "P. IVA",
+    "reservation": "Prenotazione n. {numero}",
+    "nuits": "{n, plural, one {# notte} other {# notti}}",
+    "voyageurs": "{n, plural, one {# ospite} other {# ospiti}}",
+    "hebergement": "Alloggio",
+    "menage": "Spese di pulizia",
+    "taxe": "Tassa di soggiorno",
+    "total": "Totale",
+    "manque": "Indichi nome, indirizzo e città.",
+    "telecharger": "Scarica la fattura (PDF)",
+    "champs": {
+      "nom": "Nome e cognome",
+      "societe": "Azienda (facoltativo)",
+      "adresse": "Indirizzo",
+      "ville": "CAP e città",
+      "pays": "Paese",
+      "tva": "Partita IVA (facoltativo)"
+    }
   }
 }

@@ -13,6 +13,7 @@
     "no": "Non"
   },
   "Nav": {
+    "facture": "Ma facture",
     "appTitle": "Livret d'accueil",
     "home": "Accueil",
     "map": "Carte",
@@ -263,5 +264,33 @@
     "reseau": "Impossible de vérifier pour le moment. Réessayez dans un instant.",
     "options": "Arrivée anticipée ou départ tardif ?",
     "whatsapp": "Une question ? Écrivez-nous sur WhatsApp"
+  },
+  "Facture": {
+    "titre": "Ma facture",
+    "intro": "Préremplie avec votre réservation. Corrigez vos coordonnées si besoin.",
+    "chargement": "Chargement…",
+    "absent": "Pour voir votre facture, ouvrez le livret depuis le lien reçu dans le message de votre réservation, ou écrivez-nous.",
+    "erreur": "La facture ne se charge pas. Vérifiez votre connexion puis réessayez.",
+    "numero": "Facture n° {numero}",
+    "emisePar": "Émise par",
+    "factureeA": "Facturée à",
+    "tvaClient": "N° TVA",
+    "reservation": "Réservation n° {numero}",
+    "nuits": "{n, plural, one {# nuit} other {# nuits}}",
+    "voyageurs": "{n, plural, one {# voyageur} other {# voyageurs}}",
+    "hebergement": "Hébergement",
+    "menage": "Frais de ménage",
+    "taxe": "Taxe de séjour",
+    "total": "Total",
+    "manque": "Indiquez le nom, l'adresse et la ville.",
+    "telecharger": "Télécharger la facture (PDF)",
+    "champs": {
+      "nom": "Nom et prénom",
+      "societe": "Société (facultatif)",
+      "adresse": "Adresse",
+      "ville": "Code postal et ville",
+      "pays": "Pays",
+      "tva": "N° de TVA (facultatif)"
+    }
   }
 }
