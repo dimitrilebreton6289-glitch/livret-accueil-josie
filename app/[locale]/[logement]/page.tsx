@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { DoorOpen, Info, Phone, MapPin, Clapperboard, ChevronRight, Navigation, KeyRound } from "lucide-react";
+import { DoorOpen, Info, Phone, MapPin, Clapperboard, ChevronRight, Navigation, KeyRound, ReceiptText } from "lucide-react";
 import { getLogement } from "@/data/logements";
 import { pick } from "@/lib/content";
 import { Link } from "@/i18n/navigation";
@@ -206,6 +206,7 @@ export default async function HomePage({
           {[
             { href: `${base}/pratique`, icon: Info, label: t("sections.pratique"), desc: t("descriptions.pratique") },
             { href: `${base}/numeros`, icon: Phone, label: t("sections.numeros"), desc: t("descriptions.numeros") },
+            { href: `${base}/facture`, icon: ReceiptText, label: t("facture"), desc: t("descriptions.facture") },
           ].map((r) => (
             <Link key={r.href} href={r.href} className="flex items-center gap-3 p-4 transition-soft active:bg-cream">
               <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-cream-deep text-terracotta-dark">

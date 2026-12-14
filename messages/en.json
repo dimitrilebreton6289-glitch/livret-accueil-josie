@@ -29,6 +29,7 @@
       "numeros": "Useful numbers"
     },
     "descriptions": {
+      "facture": "View and download your invoice",
       "arrivee": "Access, parking, times",
       "depart": "Instructions and times",
       "pratique": "Good to know, rules, amenities",
