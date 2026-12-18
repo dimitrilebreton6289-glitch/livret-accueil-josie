@@ -53,8 +53,8 @@ export const TILLEUL_COUP_DE_COEUR =
  * Refait d'après le livret StyQR « Tilleul 2 » (export du 2026-11-16, voir le
  * cerveau Josie : raw/documents/livrets-styqr/Tilleul-2.md) : pièce principale
  * avec canapé-lit (2 personnes), coin cuisine équipé et coin repas, salle de
- * bain avec WC. Porte n°2, sur la gauche en entrant dans la résidence. WiFi,
- * machine Nespresso. Arrivée 17h, départ 10h. Animaux acceptés (un seul, avec
+ * bain avec WC. Porte n°2, sur la gauche en entrant dans la résidence. PAS de
+ * WiFi (confirmé le 18/12/2026). Machine Nespresso. Arrivée 17h, départ 10h. Animaux acceptés (un seul, avec
  * supplément). Non-fumeur, pas de fêtes.
  *
  * Annonces : l'annonce Airbnb est une annonce multi-logements « proche
@@ -70,8 +70,6 @@ export const TILLEUL_COUP_DE_COEUR =
  * Couverture reprise de l'annonce Airbnb 1497126870002663478 (« Studio neuf », annonce « Appartements de Maxime ») le 16/11/2026 (ancienne note : photo de couverture à fournir) : la couverture actuelle est la façade de
  *    l'immeuble (photo de Tilleul 8), faute de photos propres au studio.
  * ⚠️ À vérifier par Agathe :
- *   - Nom exact du réseau WiFi : StyQR affiche « XXXX_7B50 » pour Tilleul 2 et
- *     « SFR_7B50 » pour Tilleul 9 (même mot de passe) ; « SFR_7B50 » retenu.
  *   - Quelle boîte à clés est celle de Tilleul 2 (StyQR dit seulement « devant
  *     vous » à gauche de l'immeuble) : une photo avec la boîte entourée serait
  *     utile, comme pour Tilleul 3 et Tilleul 8.
@@ -138,13 +136,18 @@ export const tilleul2: Logement = {
   },
 
   wifi: {
-    reseau: "SFR_7B50",
-    motDePasse: "wxq77svaf4pyi89kpue8",
+    reseau: "Pas de WiFi dans ce logement",
+    motDePasse: "Prévoyez votre connexion mobile (4G/5G)",
   },
 
   pratique: {
     aSavoir: [],
     aSavoirSections: [
+      {
+        titre: "📶 WiFi",
+        contenu:
+          "Le logement n'est pas équipé du WiFi. Prévoyez votre connexion mobile (4G/5G) pour vos usages internet.",
+      },
       {
         titre: "🎁 Produits d'accueil",
         contenu:
@@ -196,7 +199,6 @@ export const tilleul2: Logement = {
   },
 
   equipements: [
-    "WiFi",
     "Canapé-lit",
     "Coin cuisine équipé",
     "Plaques de cuisson",
