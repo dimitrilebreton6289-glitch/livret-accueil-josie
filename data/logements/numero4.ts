@@ -189,9 +189,9 @@ export const caponiere46 = {
       "Le code de la porte de l'immeuble et celui de la serrure de votre porte vous sont communiqués par message le jour de votre arrivée",
     etapePorche: "Passez sous le porche : l'entrée de l'immeuble se trouve sur votre gauche.",
     etapeSerrure:
-      "Pour ouvrir votre porte, composez sur la serrure le code reçu par message. Pour la refermer, levez la poignée puis appuyez sur le bouton central de la serrure.",
+      "Pour ouvrir votre porte, composez sur la serrure le code reçu par message. Pour la refermer, levez la poignée puis appuyez sur le bouton flèche de la serrure.",
     departSerrure:
-      "En partant, verrouillez la porte : levez la poignée puis appuyez sur le bouton central de la serrure",
+      "En partant, verrouillez la porte : levez la poignée puis appuyez sur le bouton flèche de la serrure",
     decouverte: [
       "Pièce de vie avec lit double (queen size 160 × 200 cm)",
       "Cuisine entièrement équipée et bar pour les repas",

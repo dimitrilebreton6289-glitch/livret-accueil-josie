@@ -12,6 +12,12 @@ import { STYQR_CONTENT } from "./i18n-styqr";
 export type Tr = { en?: string; de?: string; es?: string; it?: string };
 
 export const BASE_CONTENT: Record<string, Tr> = {
+  "En cas d'oubli des clés, le déplacement ou l'intervention d'un serrurier vous sera facturé.": {
+    en: "If you forget the keys, the call-out or the locksmith's work will be charged to you.",
+    de: "Wenn Sie die Schlüssel vergessen, wird Ihnen die Anfahrt oder der Einsatz eines Schlüsseldienstes berechnet.",
+    es: "Si olvida las llaves, se le facturará el desplazamiento o la intervención de un cerrajero.",
+    it: "Se dimenticate le chiavi, l'uscita o l'intervento di un fabbro vi saranno addebitati.",
+  },
   // ------------------------------------------ Houlgate 1 — étapes d'arrivée
   "Rendez-vous au 23 rue des Bains, à Houlgate.": {
     en: "Meet at 23 rue des Bains, in Houlgate.",

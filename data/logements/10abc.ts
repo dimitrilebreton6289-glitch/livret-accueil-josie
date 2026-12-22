@@ -114,6 +114,7 @@ export const maltot10: Logement = {
     ],
     etapes: [
       { texte: "Rendez-vous au 10 rue de Maltot : c'est la maison en briques rouges.", photo: "/logements/10abc/facade.jpg" },
+      { texte: "Votre porte : 10A tout à droite, 10B au milieu, 10C tout à gauche. La boîte à clés est juste à côté de la porte. Une fois les chiffres du code alignés, baissez la flèche noire pour l'ouvrir." },
       {
         texte:
           "Suivez ensuite les instructions reçues la veille de votre arrivée dans la messagerie de votre plateforme de réservation. Bienvenue chez vous ! 🙂",

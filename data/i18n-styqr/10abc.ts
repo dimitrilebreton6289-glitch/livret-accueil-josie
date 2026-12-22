@@ -8,6 +8,12 @@ import { studio48Tr } from "./studio48";
  */
 export const maltot10Tr: Record<string, Tr> = {
   ...studio48Tr,
+  "Votre porte : 10A tout à droite, 10B au milieu, 10C tout à gauche. La boîte à clés est juste à côté de la porte. Une fois les chiffres du code alignés, baissez la flèche noire pour l'ouvrir.": {
+    en: "Your door: 10A is on the far right, 10B in the middle, 10C on the far left. The key box is right next to the door. Once the code digits are lined up, pull the black arrow down to open it.",
+    de: "Ihre Tür: 10A ganz rechts, 10B in der Mitte, 10C ganz links. Der Schlüsselkasten befindet sich direkt neben der Tür. Wenn die Ziffern des Codes eingestellt sind, schieben Sie den schwarzen Pfeil nach unten, um ihn zu öffnen.",
+    es: "Su puerta: 10A a la derecha del todo, 10B en el medio, 10C a la izquierda del todo. La caja de llaves está justo al lado de la puerta. Cuando las cifras del código estén alineadas, baje la flecha negra para abrirla.",
+    it: "La vostra porta: 10A tutta a destra, 10B al centro, 10C tutta a sinistra. La cassetta delle chiavi è proprio accanto alla porta. Una volta allineate le cifre del codice, abbassate la freccia nera per aprirla.",
+  },
 
   "Bienvenue au 10 rue de Maltot ! Votre logement se trouve dans une jolie maison en briques rouges, dans un quartier résidentiel calme où l'on se gare facilement. Le centre historique de Caen et l'Abbaye aux Hommes sont à un quart d'heure à pied. Très bon séjour ! 🧱": {
     en: "Welcome to 10 rue de Maltot! Your home is in a lovely red-brick house, in a quiet residential area where parking is easy. Caen's historic centre and the Abbaye aux Hommes are a quarter of an hour's walk away. Enjoy your stay! 🧱",

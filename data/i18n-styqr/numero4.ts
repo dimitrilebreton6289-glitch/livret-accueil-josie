@@ -53,17 +53,17 @@ export const numero4Tr: Record<string, Tr> = {
     es: "Pase bajo el porche: la entrada del edificio está a su izquierda.",
     it: "Passate sotto il portico: l'ingresso dell'edificio è sulla vostra sinistra.",
   },
-  "Pour ouvrir votre porte, composez sur la serrure le code reçu par message. Pour la refermer, levez la poignée puis appuyez sur le bouton central de la serrure.": {
-    en: "To open your door, enter the code you received by message on the lock. To lock it again, lift the handle and then press the central button on the lock.",
-    de: "Um Ihre Tür zu öffnen, geben Sie den per Nachricht erhaltenen Code am Schloss ein. Zum Abschließen heben Sie den Türgriff an und drücken dann die mittlere Taste des Schlosses.",
-    es: "Para abrir su puerta, marque en la cerradura el código recibido por mensaje. Para cerrarla, levante la manilla y pulse el botón central de la cerradura.",
-    it: "Per aprire la porta, digitate sulla serratura il codice ricevuto via messaggio. Per richiuderla, alzate la maniglia e premete il pulsante centrale della serratura.",
+  "Pour ouvrir votre porte, composez sur la serrure le code reçu par message. Pour la refermer, levez la poignée puis appuyez sur le bouton flèche de la serrure.": {
+    en: "To open your door, enter the code you received by message on the lock. To lock it again, lift the handle and then press the arrow button on the lock.",
+    de: "Um Ihre Tür zu öffnen, geben Sie den per Nachricht erhaltenen Code am Schloss ein. Zum Abschließen heben Sie den Türgriff an und drücken dann die Pfeiltaste des Schlosses.",
+    es: "Para abrir su puerta, marque en la cerradura el código recibido por mensaje. Para cerrarla, levante la manilla y pulse el botón con la flecha de la cerradura.",
+    it: "Per aprire la porta, digitate sulla serratura il codice ricevuto via messaggio. Per richiuderla, alzate la maniglia e premete il pulsante con la freccia sulla serratura.",
   },
-  "En partant, verrouillez la porte : levez la poignée puis appuyez sur le bouton central de la serrure": {
-    en: "When you leave, lock the door: lift the handle and then press the central button on the lock",
-    de: "Beim Verlassen die Tür abschließen: Türgriff anheben und dann die mittlere Taste des Schlosses drücken",
-    es: "Al salir, cerrar la puerta con llave: levante la manilla y pulse el botón central de la cerradura",
-    it: "Uscendo, chiudere la porta: alzate la maniglia e premete il pulsante centrale della serratura",
+  "En partant, verrouillez la porte : levez la poignée puis appuyez sur le bouton flèche de la serrure": {
+    en: "When you leave, lock the door: lift the handle and then press the arrow button on the lock",
+    de: "Beim Verlassen die Tür abschließen: Türgriff anheben und dann die Pfeiltaste des Schlosses drücken",
+    es: "Al salir, cerrar la puerta con llave: levante la manilla y pulse el botón con la flecha de la cerradura",
+    it: "Uscendo, chiudere la porta: alzate la maniglia e premete il pulsante con la freccia sulla serratura",
   },
   "Pièce de vie avec lit double (queen size 160 × 200 cm)": {
     en: "Living area with a double bed (queen size 160 × 200 cm)",
