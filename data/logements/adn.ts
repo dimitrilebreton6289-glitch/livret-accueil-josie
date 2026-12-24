@@ -121,7 +121,7 @@ export const adn: Logement = {
     horaire: "Arrivée autonome à partir de 16h",
     checkinExpress: [
       "⚠️ Deux étapes : les clés sont à récupérer au 36 rue Demolombe, à 2 minutes à pied du logement",
-      "La boîte à clés contient la clé du studio et le badge qui ouvre la porte du 12 rue des Croisiers. Le code vous est communiqué par message avant votre arrivée",
+      "La boîte à clés contient la clé du studio et le badge bleu qui ouvre la porte du 12 rue des Croisiers. Le code vous est communiqué par message avant votre arrivée",
       "Le studio se trouve au 1er étage, porte de droite (tapis léopard)",
     ],
     etapes: [
@@ -137,7 +137,7 @@ export const adn: Logement = {
       },
       {
         texte:
-          "Baissez la flèche vers le bas et ouvrez la boîte. Récupérez la clé et le badge, puis refermez la boîte et brouillez le code.",
+          "Baissez la flèche vers le bas et ouvrez la boîte. Prenez bien la clé avec le badge bleu, puis refermez la boîte et brouillez le code.",
         photo: "/logements/adn/arrivee-3.jpg",
       },
       {
@@ -263,7 +263,7 @@ export const adn: Logement = {
       "Rendre l'appartement propre et rangé",
       "Fermer les fenêtres, éteindre les lumières et baisser le chauffage",
       "Penser à vous déconnecter des plateformes utilisées avec vos identifiants (Netflix, Amazon Prime, etc.)",
-      "Fermer le logement à clé, puis remettre la clé et le badge dans la boîte à clés du 36 rue Demolombe (à côté des boîtes aux lettres)",
+      "Fermer le logement à clé, puis remettre la clé et le badge bleu dans la boîte à clés du 36 rue Demolombe (à côté des boîtes aux lettres)",
     ],
     departTardif: caen.depart.departTardif,
   },

@@ -8877,11 +8877,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "⚠️ Dos etapas: las llaves se recogen en el 36 rue Demolombe, a 2 minutos a pie del alojamiento",
     it: "⚠️ Due tappe: le chiavi vanno ritirate al 36 rue Demolombe, a 2 minuti a piedi dall'alloggio",
   },
-  "La boîte à clés contient la clé du studio et le badge qui ouvre la porte du 12 rue des Croisiers. Le code vous est communiqué par message avant votre arrivée": {
-    en: "The key box contains the studio key and the fob that opens the door at 12 rue des Croisiers. The code is sent to you by message before your arrival",
-    de: "Der Schlüsselkasten enthält den Studioschlüssel und den Chip, der die Tür der 12 rue des Croisiers öffnet. Den Code erhalten Sie vor Ihrer Ankunft per Nachricht",
-    es: "La caja de llaves contiene la llave del estudio y la tarjeta que abre la puerta del 12 rue des Croisiers. El código se le envía por mensaje antes de su llegada",
-    it: "La cassetta contiene la chiave del monolocale e il badge che apre la porta del 12 rue des Croisiers. Il codice vi viene inviato per messaggio prima dell'arrivo",
+  "La boîte à clés contient la clé du studio et le badge bleu qui ouvre la porte du 12 rue des Croisiers. Le code vous est communiqué par message avant votre arrivée": {
+    en: "The key box contains the studio key and the blue fob that opens the door at 12 rue des Croisiers. The code is sent to you by message before your arrival",
+    de: "Der Schlüsselkasten enthält den Studioschlüssel und den blauen Chip, der die Tür der 12 rue des Croisiers öffnet. Den Code erhalten Sie vor Ihrer Ankunft per Nachricht",
+    es: "La caja de llaves contiene la llave del estudio y la tarjeta azul que abre la puerta del 12 rue des Croisiers. El código se le envía por mensaje antes de su llegada",
+    it: "La cassetta contiene la chiave del monolocale e il badge blu che apre la porta del 12 rue des Croisiers. Il codice vi viene inviato per messaggio prima dell'arrivo",
   },
   "Le studio se trouve au 1er étage, porte de droite (tapis léopard)": {
     en: "The studio is on the 1st floor, door on the right (leopard-print doormat)",
@@ -8901,11 +8901,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "La caja de llaves está justo al lado de los buzones. Introduzca el código recibido por mensaje.",
     it: "La cassetta portachiavi si trova proprio accanto alle cassette delle lettere. Inserite il codice ricevuto per messaggio.",
   },
-  "Baissez la flèche vers le bas et ouvrez la boîte. Récupérez la clé et le badge, puis refermez la boîte et brouillez le code.": {
-    en: "Push the arrow down and open the box. Take the key and the fob, then close the box and scramble the code.",
-    de: "Drücken Sie den Pfeil nach unten und öffnen Sie den Kasten. Nehmen Sie Schlüssel und Chip heraus, schließen Sie den Kasten wieder und verstellen Sie den Code.",
-    es: "Baje la flecha hacia abajo y abra la caja. Recoja la llave y la tarjeta, luego cierre la caja y mezcle el código.",
-    it: "Abbassate la freccia verso il basso e aprite la cassetta. Prendete la chiave e il badge, poi richiudete la cassetta e mescolate il codice.",
+  "Baissez la flèche vers le bas et ouvrez la boîte. Prenez bien la clé avec le badge bleu, puis refermez la boîte et brouillez le code.": {
+    en: "Push the arrow down and open the box. Make sure you take the key with the blue fob, then close the box and scramble the code.",
+    de: "Drücken Sie den Pfeil nach unten und öffnen Sie den Kasten. Nehmen Sie unbedingt den Schlüssel mit dem blauen Chip heraus, schließen Sie den Kasten wieder und verstellen Sie den Code.",
+    es: "Baje la flecha hacia abajo y abra la caja. Asegúrese de coger la llave con la tarjeta azul, luego cierre la caja y mezcle el código.",
+    it: "Abbassate la freccia verso il basso e aprite la cassetta. Prendete proprio la chiave con il badge blu, poi richiudete la cassetta e mescolate il codice.",
   },
   "Rendez-vous ensuite au 12 rue des Croisiers, à 2 minutes à pied (grande porte bleue). Entrez en passant le badge devant l'interphone.": {
     en: "Then go to 12 rue des Croisiers, a 2-minute walk away (large blue door). Enter by holding the fob in front of the intercom.",
@@ -8925,11 +8925,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "Suba a la 1.ª planta: es la puerta de la derecha, con el felpudo de leopardo. Abra con la llave. ¡Bienvenido a casa! 🙂",
     it: "Salite al 1° piano: è la porta a destra, con lo zerbino leopardato. Aprite con la chiave. Benvenuti a casa! 🙂",
   },
-  "Fermer le logement à clé, puis remettre la clé et le badge dans la boîte à clés du 36 rue Demolombe (à côté des boîtes aux lettres)": {
-    en: "Lock the accommodation, then put the key and the fob back in the key box at 36 rue Demolombe (next to the letterboxes)",
-    de: "Die Unterkunft abschließen und dann Schlüssel und Chip zurück in den Schlüsselkasten in der 36 rue Demolombe legen (neben den Briefkästen)",
-    es: "Cerrar el alojamiento con llave y luego volver a dejar la llave y la tarjeta en la caja de llaves del 36 rue Demolombe (junto a los buzones)",
-    it: "Chiudere l'alloggio a chiave, poi rimettere la chiave e il badge nella cassetta portachiavi del 36 rue Demolombe (accanto alle cassette delle lettere)",
+  "Fermer le logement à clé, puis remettre la clé et le badge bleu dans la boîte à clés du 36 rue Demolombe (à côté des boîtes aux lettres)": {
+    en: "Lock the accommodation, then put the key and the blue fob back in the key box at 36 rue Demolombe (next to the letterboxes)",
+    de: "Die Unterkunft abschließen und dann den Schlüssel und den blauen Chip zurück in den Schlüsselkasten in der 36 rue Demolombe legen (neben den Briefkästen)",
+    es: "Cerrar el alojamiento con llave y luego volver a dejar la llave y la tarjeta azul en la caja de llaves del 36 rue Demolombe (junto a los buzones)",
+    it: "Chiudere l'alloggio a chiave, poi rimettere la chiave e il badge blu nella cassetta portachiavi del 36 rue Demolombe (accanto alle cassette delle lettere)",
   },
   // ------------------------------------------ Boucherie 1 (Caen, 10 place de l'Ancienne Boucherie)
   "Bienvenue à Boucherie 1 ! Votre appartement se trouve sur une jolie place pavée, à deux pas de l'Abbaye aux Hommes et de l'hôtel de ville. Cafés, restaurants et petits commerces sont en bas de chez vous, et le centre historique de Caen se découvre à pied. Très bon séjour ! 🏰": {
