@@ -10,7 +10,7 @@ import { NEARBY_SAINT_SAUVEUR, LAVERIES_SAINT_SAUVEUR, chezjohan } from "./chezj
  *
  * Annonce : Airbnb 51167625 (« Chez Geo »). Pas d'annonce Booking connue.
  * Photos reprises de l'annonce Airbnb (couverture = la pièce principale ;
- * façade (ancienne, avec l'ex-fleuriste) pour l'étape 1 ; kitchenette).
+ * kitchenette).
  *
  * Refait d'après le livret StyQR « Chez Geo » (export du 2026-11-16, voir le
  * cerveau Josie : raw/documents/livrets-styqr/Chez-Geo.md) : pièce principale
@@ -60,7 +60,6 @@ export const chezgeo: Logement = {
     etapes: [
       {
         texte: "Rendez-vous au 20 rue de Bras, entre la boutique de prêt-à-porter L'élégance et le restaurant Vita Nova : c'est la porte verte.",
-        photo: "/logements/chezgeo/facade.jpg",
       },
       {
         texte:
