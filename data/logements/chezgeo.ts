@@ -5,11 +5,12 @@ import { NEARBY_SAINT_SAUVEUR, LAVERIES_SAINT_SAUVEUR, chezjohan } from "./chezj
 /**
  * Logement « Chez Geo » — studio au 1er étage (sans ascenseur) du 20 rue de
  * Bras, rue piétonne de l'hyper-centre, entre la place Saint-Sauveur et la
- * rue Saint-Pierre. Porte verte entre le fleuriste et le café.
+ * rue Saint-Pierre. Porte verte entre la boutique L'élégance et le restaurant
+ * Vita Nova.
  *
  * Annonce : Airbnb 51167625 (« Chez Geo »). Pas d'annonce Booking connue.
  * Photos reprises de l'annonce Airbnb (couverture = la pièce principale ;
- * façade avec le fleuriste pour l'étape 1 ; kitchenette).
+ * façade (ancienne, avec l'ex-fleuriste) pour l'étape 1 ; kitchenette).
  *
  * Refait d'après le livret StyQR « Chez Geo » (export du 2026-11-16, voir le
  * cerveau Josie : raw/documents/livrets-styqr/Chez-Geo.md) : pièce principale
@@ -58,7 +59,7 @@ export const chezgeo: Logement = {
     ],
     etapes: [
       {
-        texte: "Rendez-vous au 20 rue de Bras, entre le fleuriste et le café : c'est la porte verte.",
+        texte: "Rendez-vous au 20 rue de Bras, entre la boutique de prêt-à-porter L'élégance et le restaurant Vita Nova : c'est la porte verte.",
         photo: "/logements/chezgeo/facade.jpg",
       },
       {

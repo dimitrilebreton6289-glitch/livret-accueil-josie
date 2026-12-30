@@ -27,11 +27,11 @@ export const chezgeoTr: Record<string, Tr> = {
     es: "⚠️ En el vídeo se le pide que llame a un número: ya no es necesario. Basta con pulsar el botón « GEO » del portero automático y la puerta se abre",
     it: "⚠️ Nel video vi viene chiesto di chiamare un numero: non è più necessario. Basta premere il pulsante « GEO » del citofono e la porta si apre",
   },
-  "Rendez-vous au 20 rue de Bras, entre le fleuriste et le café : c'est la porte verte.": {
-    en: "Go to 20 rue de Bras, between the florist and the café: it's the green door.",
-    de: "Gehen Sie zu 20 rue de Bras, zwischen dem Blumenladen und dem Café: Es ist die grüne Tür.",
-    es: "Diríjase al 20 rue de Bras, entre la floristería y el café: es la puerta verde.",
-    it: "Recatevi al 20 rue de Bras, tra il fioraio e il caffè: è la porta verde.",
+  "Rendez-vous au 20 rue de Bras, entre la boutique de prêt-à-porter L'élégance et le restaurant Vita Nova : c'est la porte verte.": {
+    en: "Go to 20 rue de Bras, between the L'élégance clothing shop and the Vita Nova restaurant: it's the green door.",
+    de: "Gehen Sie zu 20 rue de Bras, zwischen dem Modegeschäft L'élégance und dem Restaurant Vita Nova: Es ist die grüne Tür.",
+    es: "Diríjase al 20 rue de Bras, entre la tienda de ropa L'élégance y el restaurante Vita Nova: es la puerta verde.",
+    it: "Recatevi al 20 rue de Bras, tra il negozio di abbigliamento L'élégance e il ristorante Vita Nova: è la porta verde.",
   },
   "Appuyez sur le bouton « GEO » de l'interphone (juste à droite de l'étiquette GEO, en haut à gauche) : la porte s'ouvre, il suffit de la pousser.": {
     en: "Press the « GEO » button on the intercom (just to the right of the GEO label, top left): the door unlocks, just push it open.",
