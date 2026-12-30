@@ -16,11 +16,11 @@ export const studio48Tr: Record<string, Tr> = {
     es: "¡Bienvenido al Studio 48! Su estudio está en la planta baja, en la rue de Bayeux, a dos pasos de la Abbaye aux Hommes. Cafés, restaurantes y tiendas están muy cerca, y el centro histórico de Caen se descubre a pie. ¡Que disfrute de su estancia! 🏰",
     it: "Benvenuti allo Studio 48! Il vostro monolocale si trova al piano terra, in rue de Bayeux, a due passi dall'Abbaye aux Hommes. Caffè, ristoranti e negozi sono vicinissimi, e il centro storico di Caen si scopre a piedi. Buon soggiorno! 🏰",
   },
-  "Le studio se trouve au rez-de-chaussée du 48 rue de Bayeux, derrière la porte verte": {
-    en: "The studio is on the ground floor of 48 rue de Bayeux, behind the green door",
-    de: "Das Studio liegt im Erdgeschoss von 48 rue de Bayeux, hinter der grünen Tür",
-    es: "El estudio está en la planta baja del 48 rue de Bayeux, detrás de la puerta verde",
-    it: "Il monolocale si trova al piano terra del 48 rue de Bayeux, dietro la porta verde",
+  "Le studio se trouve au rez-de-chaussée du 48 rue de Bayeux, derrière la porte blanche": {
+    en: "The studio is on the ground floor of 48 rue de Bayeux, behind the white door",
+    de: "Das Studio liegt im Erdgeschoss von 48 rue de Bayeux, hinter der weißen Tür",
+    es: "El estudio está en la planta baja del 48 rue de Bayeux, detrás de la puerta blanca",
+    it: "Il monolocale si trova al piano terra del 48 rue de Bayeux, dietro la porta bianca",
   },
   "Suivez les étapes ci-dessous pour accéder au studio": {
     en: "Follow the steps below to get into the studio",
@@ -34,11 +34,11 @@ export const studio48Tr: Record<string, Tr> = {
     es: "Diríjase al 48 rue de Bayeux.",
     it: "Recatevi al 48 rue de Bayeux.",
   },
-  "La boîte à clés se trouve à côté de la porte verte. Composez le code reçu par message, puis baissez le loquet noir pour ouvrir la boîte.": {
-    en: "The key box is next to the green door. Enter the code you received by message, then pull down the black latch to open the box.",
-    de: "Die Schlüsselbox befindet sich neben der grünen Tür. Geben Sie den per Nachricht erhaltenen Code ein und ziehen Sie dann den schwarzen Riegel nach unten, um die Box zu öffnen.",
-    es: "La caja de llaves está junto a la puerta verde. Marque el código recibido por mensaje y baje el pestillo negro para abrir la caja.",
-    it: "La cassetta portachiavi si trova accanto alla porta verde. Digitate il codice ricevuto via messaggio, poi abbassate la levetta nera per aprire la cassetta.",
+  "La boîte à clés se trouve à côté de la porte blanche. Composez le code reçu par message, puis baissez le loquet noir pour ouvrir la boîte.": {
+    en: "The key box is next to the white door. Enter the code you received by message, then pull down the black latch to open the box.",
+    de: "Die Schlüsselbox befindet sich neben der weißen Tür. Geben Sie den per Nachricht erhaltenen Code ein und ziehen Sie dann den schwarzen Riegel nach unten, um die Box zu öffnen.",
+    es: "La caja de llaves está junto a la puerta blanca. Marque el código recibido por mensaje y baje el pestillo negro para abrir la caja.",
+    it: "La cassetta portachiavi si trova accanto alla porta bianca. Digitate il codice ricevuto via messaggio, poi abbassate la levetta nera per aprire la cassetta.",
   },
   "Récupérez la clé, refermez la boîte et brouillez le code.": {
     en: "Take the key, close the box and scramble the code.",
@@ -46,11 +46,11 @@ export const studio48Tr: Record<string, Tr> = {
     es: "Recoja la llave, cierre la caja y desordene el código.",
     it: "Prendete la chiave, richiudete la cassetta e mescolate il codice.",
   },
-  "Ouvrez la porte verte avec la clé : le studio est au rez-de-chaussée. Bienvenue chez vous ! 💐": {
-    en: "Open the green door with the key: the studio is on the ground floor. Welcome home! 💐",
-    de: "Öffnen Sie die grüne Tür mit dem Schlüssel: Das Studio liegt im Erdgeschoss. Willkommen zu Hause! 💐",
-    es: "Abra la puerta verde con la llave: el estudio está en la planta baja. ¡Bienvenido a casa! 💐",
-    it: "Aprite la porta verde con la chiave: il monolocale è al piano terra. Benvenuti a casa! 💐",
+  "Ouvrez la porte blanche avec la clé : le studio est au rez-de-chaussée. Bienvenue chez vous ! 💐": {
+    en: "Open the white door with the key: the studio is on the ground floor. Welcome home! 💐",
+    de: "Öffnen Sie die weiße Tür mit dem Schlüssel: Das Studio liegt im Erdgeschoss. Willkommen zu Hause! 💐",
+    es: "Abra la puerta blanca con la llave: el estudio está en la planta baja. ¡Bienvenido a casa! 💐",
+    it: "Aprite la porta bianca con la chiave: il monolocale è al piano terra. Benvenuti a casa! 💐",
   },
   "Stationnement payant en journée (9h30-12h30 et 14h-19h) rue de Bayeux (gratuit au-delà du Carrefour Express), rue Guillaume le Conquérant, rue Caponière et rue Saint-Martin.\nStationnement gratuit rue Bicoquet, rue Caponière (après le coiffeur Henriette), rue Neuve Bourg l'Abbé, rue de Bretagne, rue de l'Académie et rue d'Hastings.\nParkings souterrains payants : Mairie et Paul Doumer. Tarifs : indigoneo.fr\nEn voirie : 1 h gratuite le mercredi et 2 h gratuites le samedi.": {
     en: "Paid street parking during the day (9:30 a.m.-12:30pm and 2pm-7pm) on rue de Bayeux (free beyond the Carrefour Express), rue Guillaume le Conquérant, rue Caponière and rue Saint-Martin.\nFree parking on rue Bicoquet, rue Caponière (after the Henriette hairdresser), rue Neuve Bourg l'Abbé, rue de Bretagne, rue de l'Académie and rue d'Hastings.\nPaid underground car parks: Mairie and Paul Doumer. Rates: indigoneo.fr\nOn-street parking: 1 hour free on Wednesdays and 2 hours free on Saturdays.",

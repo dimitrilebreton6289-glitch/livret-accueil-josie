@@ -70,7 +70,7 @@ const LAVERIES: Lieu[] = [
 
 /**
  * Logement « Studio 48 » — studio au rez-de-chaussée du 48 rue de Bayeux,
- * derrière la porte verte, à deux pas de l'Abbaye aux Hommes et de la place de
+ * derrière la porte blanche, à deux pas de l'Abbaye aux Hommes et de la place de
  * l'Ancienne Boucherie.
  *
  * Annonces : Booking 15395060. Pas d'annonce Airbnb identifiée.
@@ -113,7 +113,7 @@ export const studio48: Logement = {
   arrivee: {
     horaire: "Arrivée autonome à partir de 17h",
     checkinExpress: [
-      "Le studio se trouve au rez-de-chaussée du 48 rue de Bayeux, derrière la porte verte",
+      "Le studio se trouve au rez-de-chaussée du 48 rue de Bayeux, derrière la porte blanche",
       "Le code de la boîte à clés vous est communiqué par message le jour de votre arrivée",
       "Suivez les étapes ci-dessous pour accéder au studio",
     ],
@@ -121,10 +121,11 @@ export const studio48: Logement = {
       { texte: "Rendez-vous au 48 rue de Bayeux." },
       {
         texte:
-          "La boîte à clés se trouve à côté de la porte verte. Composez le code reçu par message, puis baissez le loquet noir pour ouvrir la boîte.",
+          "La boîte à clés se trouve à côté de la porte blanche. Composez le code reçu par message, puis baissez le loquet noir pour ouvrir la boîte.",
+        photo: "/logements/studio48/porte.jpg",
       },
       { texte: "Récupérez la clé, refermez la boîte et brouillez le code." },
-      { texte: "Ouvrez la porte verte avec la clé : le studio est au rez-de-chaussée. Bienvenue chez vous ! 💐" },
+      { texte: "Ouvrez la porte blanche avec la clé : le studio est au rez-de-chaussée. Bienvenue chez vous ! 💐" },
     ],
     arriveeAnticipee: {
       texte:
