@@ -182,7 +182,13 @@ export const studio48: Logement = {
       {
         titre: "🌡️ Chauffage",
         contenu:
-          "Pour allumer les radiateurs, appuyez sur le bouton On/Off, puis réglez la température avec les flèches. Merci de veiller à limiter votre consommation.",
+          "Allumez le radiateur avec le bouton On/Off (le symbole ⏻), puis réglez la température avec les flèches. Merci de limiter votre consommation, et de baisser ou d'éteindre le radiateur à votre départ de l'appartement.",
+        photos: ["/logements/studio48/radiateur.jpg"],
+      },
+      {
+        titre: "🪟 Volet électrique",
+        contenu: "La télécommande du volet électrique se trouve à l'endroit indiqué sur la photo. Elle permet d'ouvrir et de fermer le volet : flèche du haut pour ouvrir, flèche du bas pour fermer.",
+        photos: ["/logements/studio48/volet.jpg"],
       },
       {
         titre: "🍽️ Vaisselle",

@@ -172,4 +172,22 @@ export const studio48Tr: Record<string, Tr> = {
     es: "Empiece con un café en la plaza de l'Ancienne Boucherie y visite después la Abbaye aux Hommes, justo al lado. El viernes por la mañana, no se pierda el mercado de la plaza Saint-Sauveur. Para comer, los sitios preferidos de Agathe: Les Burgers de Colette, Le Mug, Bœuf & Cow, Le Bistrot Basque y A Contre Sens. Para tomar algo: Nonna o Âmbar.",
     it: "Iniziate con un caffè in place de l'Ancienne Boucherie, poi visitate l'Abbaye aux Hommes proprio accanto. Il venerdì mattina non perdetevi il mercato di place Saint-Sauveur. Per mangiare, gli indirizzi preferiti di Agathe: Les Burgers de Colette, Le Mug, Bœuf & Cow, Le Bistrot Basque e A Contre Sens. Per un drink: Nonna o Âmbar.",
   },
+  "Allumez le radiateur avec le bouton On/Off (le symbole ⏻), puis réglez la température avec les flèches. Merci de limiter votre consommation, et de baisser ou d'éteindre le radiateur à votre départ de l'appartement.": {
+    en: "Turn the heater on with the On/Off button (the ⏻ symbol), then set the temperature with the arrows. Please keep your energy use down, and turn the heater down or off when you leave the apartment.",
+    de: "Schalten Sie den Heizkörper mit der Ein/Aus-Taste (Symbol ⏻) ein und stellen Sie dann die Temperatur mit den Pfeilen ein. Bitte gehen Sie sparsam mit Energie um und drehen Sie den Heizkörper herunter oder schalten Sie ihn aus, wenn Sie die Wohnung verlassen.",
+    es: "Encienda el radiador con el botón On/Off (el símbolo ⏻) y ajuste la temperatura con las flechas. Le rogamos que limite su consumo y que baje o apague el radiador al salir del apartamento.",
+    it: "Accendete il radiatore con il pulsante On/Off (il simbolo ⏻), poi regolate la temperatura con le frecce. Vi preghiamo di limitare i consumi e di abbassare o spegnere il radiatore quando lasciate l'appartamento.",
+  },
+  "🪟 Volet électrique": {
+    en: "🪟 Electric shutter",
+    de: "🪟 Elektrischer Rollladen",
+    es: "🪟 Persiana eléctrica",
+    it: "🪟 Tapparella elettrica",
+  },
+  "La télécommande du volet électrique se trouve à l'endroit indiqué sur la photo. Elle permet d'ouvrir et de fermer le volet : flèche du haut pour ouvrir, flèche du bas pour fermer.": {
+    en: "The remote control for the electric shutter is in the spot shown in the photo. Use it to open and close the shutter: up arrow to open, down arrow to close.",
+    de: "Die Fernbedienung für den elektrischen Rollladen befindet sich an der auf dem Foto gezeigten Stelle. Damit öffnen und schließen Sie den Rollladen: Pfeil nach oben zum Öffnen, Pfeil nach unten zum Schließen.",
+    es: "El mando de la persiana eléctrica está en el lugar que muestra la foto. Sirve para abrir y cerrar la persiana: flecha arriba para abrir, flecha abajo para cerrar.",
+    it: "Il telecomando della tapparella elettrica si trova nel punto indicato nella foto. Serve per aprire e chiudere la tapparella: freccia su per aprire, freccia giù per chiudere.",
+  },
 };
