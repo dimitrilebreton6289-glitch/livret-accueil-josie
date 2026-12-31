@@ -7839,11 +7839,11 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "• 🛏️ Dos camas dobles de 160 × 200 con ropa de cama cómoda\n• 🕸️ Dormitorio en altillo con red suspendida y hamaca interior\n• 👶 Cama infantil, cuna y cuna de viaje\n• ➕ Almohadas y mantas adicionales\n• 🧺 Sábanas, toallas, jabón y papel higiénico incluidos\n• 👕 Armarios, perchas, plancha y tendedero",
     it: "• 🛏️ Due letti matrimoniali 160 × 200 con biancheria confortevole\n• 🕸️ Camera soppalcata con rete sospesa e amaca interna\n• 👶 Lettino per bambini, culla e lettino da viaggio\n• ➕ Cuscini e coperte aggiuntivi\n• 🧺 Lenzuola, asciugamani, sapone e carta igienica forniti\n• 👕 Spazi per riporre, grucce, ferro da stiro e stendibiancheria",
   },
-  "La cuisine est équipée pour préparer vos repas :\n\n• 🔥 Cuisinière gaz 5 feux et four\n• 🍲 Four à micro-ondes\n• ❄️ Réfrigérateur et mini-réfrigérateur\n• ☕ Cafetière filtre (café fourni), bouilloire et grille-pain\n• 🍴 Vaisselle, couverts, verres à vin, casseroles et poêles\n• 🧂 Huile, sel et poivre fournis\n• 🪑 Table à manger": {
-    en: "The kitchen is equipped for preparing your meals:\n\n• 🔥 5-burner gas cooker and oven\n• 🍲 Microwave\n• ❄️ Fridge and mini-fridge\n• ☕ Filter coffee maker (coffee provided), kettle and toaster\n• 🍴 Crockery, cutlery, wine glasses, pots and pans\n• 🧂 Oil, salt and pepper provided\n• 🪑 Dining table",
-    de: "Die Küche ist für die Zubereitung Ihrer Mahlzeiten ausgestattet:\n\n• 🔥 Gasherd mit 5 Flammen und Backofen\n• 🍲 Mikrowelle\n• ❄️ Kühlschrank und Minikühlschrank\n• ☕ Filterkaffeemaschine (Kaffee vorhanden), Wasserkocher und Toaster\n• 🍴 Geschirr, Besteck, Weingläser, Töpfe und Pfannen\n• 🧂 Öl, Salz und Pfeffer vorhanden\n• 🪑 Esstisch",
-    es: "La cocina está equipada para preparar sus comidas:\n\n• 🔥 Cocina de gas de 5 fuegos y horno\n• 🍲 Microondas\n• ❄️ Frigorífico y minifrigorífico\n• ☕ Cafetera de filtro (café incluido), hervidor y tostadora\n• 🍴 Vajilla, cubiertos, copas de vino, ollas y sartenes\n• 🧂 Aceite, sal y pimienta incluidos\n• 🪑 Mesa de comedor",
-    it: "La cucina è attrezzata per preparare i vostri pasti:\n\n• 🔥 Cucina a gas a 5 fuochi e forno\n• 🍲 Microonde\n• ❄️ Frigorifero e minifrigo\n• ☕ Macchina da caffè americano (caffè fornito), bollitore e tostapane\n• 🍴 Stoviglie, posate, bicchieri da vino, pentole e padelle\n• 🧂 Olio, sale e pepe forniti\n• 🪑 Tavolo da pranzo",
+  "La cuisine est équipée pour préparer vos repas :\n\n• 🔥 Cuisinière gaz 5 feux et four\n• 🍲 Four à micro-ondes\n• ❄️ Réfrigérateur et mini-réfrigérateur\n• ☕ Cafetière filtre, bouilloire et grille-pain\n• 🍴 Vaisselle, couverts, verres à vin, casseroles et poêles\n• 🧂 Huile, sel et poivre fournis\n• 🪑 Table à manger": {
+    en: "The kitchen is equipped for preparing your meals:\n\n• 🔥 5-burner gas cooker and oven\n• 🍲 Microwave\n• ❄️ Fridge and mini-fridge\n• ☕ Filter coffee maker, kettle and toaster\n• 🍴 Crockery, cutlery, wine glasses, pots and pans\n• 🧂 Oil, salt and pepper provided\n• 🪑 Dining table",
+    de: "Die Küche ist für die Zubereitung Ihrer Mahlzeiten ausgestattet:\n\n• 🔥 Gasherd mit 5 Flammen und Backofen\n• 🍲 Mikrowelle\n• ❄️ Kühlschrank und Minikühlschrank\n• ☕ Filterkaffeemaschine, Wasserkocher und Toaster\n• 🍴 Geschirr, Besteck, Weingläser, Töpfe und Pfannen\n• 🧂 Öl, Salz und Pfeffer vorhanden\n• 🪑 Esstisch",
+    es: "La cocina está equipada para preparar sus comidas:\n\n• 🔥 Cocina de gas de 5 fuegos y horno\n• 🍲 Microondas\n• ❄️ Frigorífico y minifrigorífico\n• ☕ Cafetera de filtro, hervidor y tostadora\n• 🍴 Vajilla, cubiertos, copas de vino, ollas y sartenes\n• 🧂 Aceite, sal y pimienta incluidos\n• 🪑 Mesa de comedor",
+    it: "La cucina è attrezzata per preparare i vostri pasti:\n\n• 🔥 Cucina a gas a 5 fuochi e forno\n• 🍲 Microonde\n• ❄️ Frigorifero e minifrigo\n• ☕ Macchina da caffè americano, bollitore e tostapane\n• 🍴 Stoviglie, posate, bicchieri da vino, pentole e padelle\n• 🧂 Olio, sale e pepe forniti\n• 🪑 Tavolo da pranzo",
   },
   "🎲 Jeux & lecture": {
     en: "🎲 Games & reading",
@@ -7941,12 +7941,7 @@ export const BASE_CONTENT: Record<string, Tr> = {
     es: "Horno y microondas",
     it: "Forno e microonde",
   },
-  "Cafetière filtre & café": {
-    en: "Filter coffee maker & coffee",
-    de: "Filterkaffeemaschine & Kaffee",
-    es: "Cafetera de filtro y café",
-    it: "Macchina da caffè americano e caffè",
-  },
+
   "Grille-pain & bouilloire": {
     en: "Toaster & kettle",
     de: "Toaster & Wasserkocher",

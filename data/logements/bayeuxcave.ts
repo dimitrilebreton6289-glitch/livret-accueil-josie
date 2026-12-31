@@ -256,7 +256,7 @@ export const bayeuxcave: Logement = {
       {
         titre: "🎁 Produits d'accueil",
         contenu:
-          "À votre arrivée, vous trouverez à disposition : papier toilette, gel douche/shampooing, sel et poivre, du café et du thé, du produit vaisselle et une éponge.",
+          "À votre arrivée, vous trouverez à disposition : papier toilette, gel douche/shampooing, sel et poivre, du thé, du produit vaisselle et une éponge.",
       },
       {
         titre: "🛏️ Linge de maison",

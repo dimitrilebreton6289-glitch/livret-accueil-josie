@@ -80,11 +80,11 @@ export const demolombeTr: Record<string, Tr> = {
     es: "Se proporcionan sábanas para la cama. Cada huésped dispone de una toalla de baño. También tiene a su disposición una alfombrilla de baño y un paño de cocina.",
     it: "Le lenzuola per il letto sono fornite. Ogni ospite dispone di un asciugamano. Sono a disposizione anche un tappetino da bagno e uno strofinaccio da cucina.",
   },
-  "Une cafetière classique à filtre (café moulu) est à votre disposition dans la cuisine.": {
-    en: "A classic filter coffee maker (ground coffee) is available in the kitchen.",
-    de: "In der Küche steht Ihnen eine klassische Filterkaffeemaschine (gemahlener Kaffee) zur Verfügung.",
-    es: "En la cocina tiene a su disposición una cafetera clásica de filtro (café molido).",
-    it: "In cucina è a vostra disposizione una classica macchina da caffè americano con filtro (caffè macinato).",
+  "Une cafetière classique à filtre est à votre disposition dans la cuisine.": {
+    en: "A classic filter coffee maker is available in the kitchen.",
+    de: "In der Küche steht Ihnen eine klassische Filterkaffeemaschine zur Verfügung.",
+    es: "En la cocina tiene a su disposición una cafetera clásica de filtro.",
+    it: "In cucina è a vostra disposizione una classica macchina da caffè americano con filtro.",
   },
   "Les boutons sont tactiles. Si la plaque se verrouille, restez appuyé très longuement (environ 30 à 40 secondes) sur le cadenas pour la déverrouiller.": {
     en: "The controls are touch-sensitive. If the hob locks, press and hold the padlock for a long time (about 30 to 40 seconds) to unlock it.",

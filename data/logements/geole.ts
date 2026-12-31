@@ -172,7 +172,7 @@ export const geole: Logement = {
       {
         titre: "🎁 Produits d'accueil",
         contenu:
-          "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du café et du thé, du produit vaisselle et une éponge.",
+          "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du thé, du produit vaisselle et une éponge.",
       },
       {
         titre: "🛏️ Linge de maison",
@@ -187,7 +187,7 @@ export const geole: Logement = {
       },
       {
         titre: "☕ Machine à café",
-        contenu: "La machine à café est une cafetière classique, avec du café moulu.",
+        contenu: "La machine à café est une cafetière à filtre.",
         photos: ["/logements/geole/cuisine.jpg"],
       },
       {

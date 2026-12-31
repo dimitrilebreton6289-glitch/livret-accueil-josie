@@ -86,11 +86,11 @@ export const bayeuxcaveTr: Record<string, Tr> = {
     es: "Baño con bañera y lavadora",
     it: "Bagno con vasca e lavatrice",
   },
-  "À votre arrivée, vous trouverez à disposition : papier toilette, gel douche/shampooing, sel et poivre, du café et du thé, du produit vaisselle et une éponge.": {
-    en: "On arrival, you'll find: toilet paper, shower gel/shampoo, salt and pepper, coffee and tea, washing-up liquid and a sponge.",
-    de: "Bei Ihrer Ankunft finden Sie: Toilettenpapier, Duschgel/Shampoo, Salz und Pfeffer, Kaffee und Tee, Spülmittel und einen Schwamm.",
-    es: "A su llegada encontrará: papel higiénico, gel de ducha/champú, sal y pimienta, café y té, lavavajillas líquido y una esponja.",
-    it: "Al vostro arrivo troverete: carta igienica, bagnoschiuma/shampoo, sale e pepe, caffè e tè, detersivo per i piatti e una spugna.",
+  "À votre arrivée, vous trouverez à disposition : papier toilette, gel douche/shampooing, sel et poivre, du thé, du produit vaisselle et une éponge.": {
+    en: "On arrival, you'll find: toilet paper, shower gel/shampoo, salt and pepper, tea, washing-up liquid and a sponge.",
+    de: "Bei Ihrer Ankunft finden Sie: Toilettenpapier, Duschgel/Shampoo, Salz und Pfeffer, Tee, Spülmittel und einen Schwamm.",
+    es: "A su llegada encontrará: papel higiénico, gel de ducha/champú, sal y pimienta, té, lavavajillas líquido y una esponja.",
+    it: "Al vostro arrivo troverete: carta igienica, bagnoschiuma/shampoo, sale e pepe, tè, detersivo per i piatti e una spugna.",
   },
   "Les draps sont fournis pour les deux lits doubles. Chaque voyageur dispose d'une serviette de toilette. Un tapis de bain et un torchon de cuisine sont également à votre disposition.": {
     en: "Sheets are provided for both double beds. Each guest has a bath towel. A bath mat and a tea towel are also provided.",

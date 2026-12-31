@@ -176,7 +176,7 @@ export const demolombe: Logement = {
       },
       {
         titre: "☕ Machine à café",
-        contenu: "Une cafetière classique à filtre (café moulu) est à votre disposition dans la cuisine.",
+        contenu: "Une cafetière classique à filtre est à votre disposition dans la cuisine.",
         photos: ["/logements/demolombe/cafe.jpg"],
       },
       {

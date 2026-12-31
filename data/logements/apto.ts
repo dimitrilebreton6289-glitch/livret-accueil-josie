@@ -163,7 +163,7 @@ export const apto: Logement = {
       {
         titre: "🍳 Cuisine",
         contenu:
-          "La cuisine est équipée pour préparer vos repas :\n\n• 🔥 Cuisinière gaz 5 feux et four\n• 🍲 Four à micro-ondes\n• ❄️ Réfrigérateur et mini-réfrigérateur\n• ☕ Cafetière filtre (café fourni), bouilloire et grille-pain\n• 🍴 Vaisselle, couverts, verres à vin, casseroles et poêles\n• 🧂 Huile, sel et poivre fournis\n• 🪑 Table à manger",
+          "La cuisine est équipée pour préparer vos repas :\n\n• 🔥 Cuisinière gaz 5 feux et four\n• 🍲 Four à micro-ondes\n• ❄️ Réfrigérateur et mini-réfrigérateur\n• ☕ Cafetière filtre, bouilloire et grille-pain\n• 🍴 Vaisselle, couverts, verres à vin, casseroles et poêles\n• 🧂 Huile, sel et poivre fournis\n• 🪑 Table à manger",
       },
       {
         titre: "🎲 Jeux & lecture",
@@ -228,7 +228,7 @@ export const apto: Logement = {
     "Cuisinière gaz 5 feux",
     "Four & micro-ondes",
     "Réfrigérateur",
-    "Cafetière filtre & café",
+    "Cafetière filtre",
     "Grille-pain & bouilloire",
     "Espace de travail",
     "Jeux de société & livres",

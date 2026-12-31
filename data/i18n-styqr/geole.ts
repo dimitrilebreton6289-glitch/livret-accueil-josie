@@ -92,11 +92,11 @@ export const geoleTr: Record<string, Tr> = {
     es: "Para cerrar la puerta con llave, levante primero la manilla hasta la posición vertical y luego gire la llave.",
     it: "Per chiudere la porta a chiave, sollevate prima la maniglia in verticale, poi girate la chiave.",
   },
-  "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du café et du thé, du produit vaisselle et une éponge.": {
-    en: "On arrival you will find: toilet paper, a mini shower gel/shampoo per person, salt and pepper, coffee and tea, washing-up liquid and a sponge.",
-    de: "Bei Ihrer Ankunft finden Sie: Toilettenpapier, eine Mini-Flasche Duschgel/Shampoo pro Person, Salz und Pfeffer, Kaffee und Tee, Spülmittel und einen Schwamm.",
-    es: "A su llegada encontrará: papel higiénico, un gel de ducha/champú en miniatura por persona, sal y pimienta, café y té, lavavajillas líquido y una esponja.",
-    it: "Al vostro arrivo troverete: carta igienica, un bagnoschiuma/shampoo formato mini a persona, sale e pepe, caffè e tè, detersivo per i piatti e una spugna.",
+  "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du thé, du produit vaisselle et une éponge.": {
+    en: "On arrival you will find: toilet paper, a mini shower gel/shampoo per person, salt and pepper, tea, washing-up liquid and a sponge.",
+    de: "Bei Ihrer Ankunft finden Sie: Toilettenpapier, eine Mini-Flasche Duschgel/Shampoo pro Person, Salz und Pfeffer, Tee, Spülmittel und einen Schwamm.",
+    es: "A su llegada encontrará: papel higiénico, un gel de ducha/champú en miniatura por persona, sal y pimienta, té, lavavajillas líquido y una esponja.",
+    it: "Al vostro arrivo troverete: carta igienica, un bagnoschiuma/shampoo formato mini a persona, sale e pepe, tè, detersivo per i piatti e una spugna.",
   },
   "Les draps sont fournis pour le canapé-lit. Chaque voyageur dispose d'une serviette de toilette. Un tapis de bain et un torchon de cuisine sont également à votre disposition.": {
     en: "Sheets are provided for the sofa bed. Each guest has a bath towel. A bath mat and a tea towel are also provided.",
@@ -104,12 +104,13 @@ export const geoleTr: Record<string, Tr> = {
     es: "Se proporcionan sábanas para el sofá cama. Cada huésped dispone de una toalla. También tiene a su disposición una alfombrilla de baño y un paño de cocina.",
     it: "Le lenzuola sono fornite per il divano letto. Ogni ospite ha a disposizione un asciugamano. Sono inoltre a vostra disposizione un tappetino da bagno e uno strofinaccio da cucina.",
   },
-  "La machine à café est une cafetière classique, avec du café moulu.": {
-    en: "The coffee machine is a classic filter coffee maker, used with ground coffee.",
-    de: "Die Kaffeemaschine ist eine klassische Filterkaffeemaschine für gemahlenen Kaffee.",
-    es: "La cafetera es una cafetera clásica de filtro, con café molido.",
-    it: "La macchina del caffè è una classica macchina all'americana, con caffè macinato.",
+  "La machine à café est une cafetière à filtre.": {
+    en: "The coffee machine is a drip coffee maker.",
+    de: "Die Kaffeemaschine ist eine Filterkaffeemaschine.",
+    es: "La cafetera es de filtro.",
+    it: "La macchina del caffè è una caffettiera a filtro.",
   },
+
   "1. Appuyez sur le bouton On/Off de la télécommande pour allumer le téléviseur.\n2. Utilisez cette même télécommande pour changer de chaîne et régler le volume.": {
     en: "1. Press the On/Off button on the remote to switch on the TV.\n2. Use the same remote to change channels and adjust the volume.",
     de: "1. Drücken Sie die Ein/Aus-Taste der Fernbedienung, um den Fernseher einzuschalten.\n2. Verwenden Sie dieselbe Fernbedienung, um den Sender zu wechseln und die Lautstärke einzustellen.",
