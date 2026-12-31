@@ -158,7 +158,7 @@ export const studio48: Logement = {
       {
         titre: "🎁 Produits d'accueil",
         contenu:
-          "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du café et du thé, du produit vaisselle et une éponge.",
+          "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du thé, du produit vaisselle et une éponge.",
       },
       {
         titre: "🛏️ Linge de maison",
@@ -167,7 +167,7 @@ export const studio48: Logement = {
       },
       {
         titre: "☕ Machine à café",
-        contenu: "La machine à café est une cafetière à filtre. Du café vous est offert à votre arrivée.",
+        contenu: "La machine à café est une cafetière à filtre.",
       },
       {
         titre: "🔥 Plaque de cuisson",

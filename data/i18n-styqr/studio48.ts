@@ -70,11 +70,11 @@ export const studio48Tr: Record<string, Tr> = {
     es: "Baño con inodoro",
     it: "Bagno con WC",
   },
-  "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du café et du thé, du produit vaisselle et une éponge.": {
-    en: "On arrival you'll find: toilet paper, a mini shower gel/shampoo per person, salt and pepper, coffee and tea, washing-up liquid and a sponge.",
-    de: "Bei Ihrer Ankunft finden Sie: Toilettenpapier, ein Mini-Duschgel/Shampoo pro Person, Salz und Pfeffer, Kaffee und Tee, Spülmittel und einen Schwamm.",
-    es: "A su llegada encontrará: papel higiénico, un gel de ducha/champú en miniatura por persona, sal y pimienta, café y té, lavavajillas y una esponja.",
-    it: "Al vostro arrivo troverete: carta igienica, un mini bagnoschiuma/shampoo a persona, sale e pepe, caffè e tè, detersivo per i piatti e una spugna.",
+  "À votre arrivée, vous trouverez : papier toilette, une miniature de gel douche/shampooing par personne, sel et poivre, du thé, du produit vaisselle et une éponge.": {
+    en: "On arrival you'll find: toilet paper, a mini shower gel/shampoo per person, salt and pepper, tea, washing-up liquid and a sponge.",
+    de: "Bei Ihrer Ankunft finden Sie: Toilettenpapier, ein Mini-Duschgel/Shampoo pro Person, Salz und Pfeffer, Tee, Spülmittel und einen Schwamm.",
+    es: "A su llegada encontrará: papel higiénico, un gel de ducha/champú en miniatura por persona, sal y pimienta, té, lavavajillas y una esponja.",
+    it: "Al vostro arrivo troverete: carta igienica, un mini bagnoschiuma/shampoo a persona, sale e pepe, tè, detersivo per i piatti e una spugna.",
   },
   "Les draps sont fournis pour le canapé-lit. Chaque voyageur dispose d'une serviette de toilette. Un tapis de bain et un torchon de cuisine sont également à votre disposition.": {
     en: "Bed linen is provided for the sofa bed. Each guest has a bath towel. A bath mat and a tea towel are also provided.",
@@ -82,11 +82,11 @@ export const studio48Tr: Record<string, Tr> = {
     es: "Se proporcionan sábanas para el sofá cama. Cada huésped dispone de una toalla. También hay una alfombrilla de baño y un paño de cocina.",
     it: "Le lenzuola sono fornite per il divano letto. Ogni ospite ha un asciugamano. Sono a disposizione anche un tappetino da bagno e uno strofinaccio da cucina.",
   },
-  "La machine à café est une cafetière à filtre. Du café vous est offert à votre arrivée.": {
-    en: "The coffee machine is a drip coffee maker. Some coffee is provided on arrival.",
-    de: "Die Kaffeemaschine ist eine Filterkaffeemaschine. Bei Ihrer Ankunft liegt Kaffee für Sie bereit.",
-    es: "La cafetera es de filtro. A su llegada le ofrecemos café.",
-    it: "La macchina del caffè è una caffettiera a filtro. Al vostro arrivo troverete del caffè in omaggio.",
+  "La machine à café est une cafetière à filtre.": {
+    en: "The coffee machine is a drip coffee maker.",
+    de: "Die Kaffeemaschine ist eine Filterkaffeemaschine.",
+    es: "La cafetera es de filtro.",
+    it: "La macchina del caffè è una caffettiera a filtro.",
   },
   "1. Appuyez sur le bouton On/Off pour allumer le téléviseur.\n2. Avec la télécommande de la box, appuyez sur On/Off pour allumer le décodeur.\n3. Utilisez ensuite la télécommande de la box pour changer de chaîne et régler le volume.": {
     en: "1. Press the On/Off button to turn on the TV.\n2. With the box remote, press On/Off to turn on the set-top box.\n3. Then use the box remote to change channels and adjust the volume.",
