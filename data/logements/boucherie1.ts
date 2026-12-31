@@ -218,7 +218,7 @@ export const boucherie1: Logement = {
       "TV",
     ],
     reglementInterieur: {
-      capaciteMax: 4,
+      capaciteMax: 2,
       nonFumeur: true,
       animauxAcceptes: true,
       evenementsAutorises: false,
